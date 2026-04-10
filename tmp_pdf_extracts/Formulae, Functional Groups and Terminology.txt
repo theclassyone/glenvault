@@ -1,0 +1,305 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Formulae, Functional Groups &
+Terminology
+Contents
+Organic Formulae
+Homologous Series
+Saturated & Unsaturated Compounds
+Naming Organic CompoundsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+Organic Formulae
+Displayed formulae
+Organic Chemistry is the scientific study of the structure, properties, and reactions of
+organic compounds.
+Organic compounds are those which contain carbon
+For conventional reasons metal carbonates, carbon dioxide and carbon monoxide are
+not included in organic compounds
+Many of the structures you will be drawing are hydrocarbons
+A hydrocarbon is a compound that contains only hydrogen and carbon atoms
+Organic compounds can be represented in a number of ways:
+Displayed Formulae
+General Formulae
+Structural Formulae
+The displayed formula shows the spatial arrangement of all the atoms and bonds in a
+molecule
+For example:
+This displayed formula tells us several things about the compound
+It has 5 carbon atoms
+It has 12 hydrogen atoms
+It has only single bonds 
+Structural formulae
+Extended tier only 
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+In structural formulae, enough information is shown to make the structure clear, but most
+of the actual covalent bonds are omitted
+Only important bonds are always shown, such as double and triple bonds
+Identical groups can be bracketed together
+Side groups are also shown using brackets
+Straight chain alkanes are shown as follows:
+Structural isomers
+Structural isomers are compounds that have the same molecular formula but different
+structural formulae
+The molecular formula is the actual number of atoms of each element in a compound
+Compounds with the same molecular formula can have different structural formulae due
+to the different arrangement of their atoms in space
+Two examples of structural isomers are shown below 
+Table showing structural isomerism in CH
+410Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+Table showing structural isomerism in CH
+48
+Examiner Tips and Tricks
+Remember: Only double and triple bonds are shown in structural formulae.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+Homologous Series
+Homologous series
+A homologous series is a family of organic compounds that have similar features and
+chemical properties due to them having the same functional group
+The functional group is a group of atoms which are bonded in a specific arrangement
+that is responsible for the characteristic reactions of each member of a homologous
+series
+Table of compounds & their functional groups
+Family Functional Group Name ends in...
+Alkane C-C -ane
+Alkene C=C -ene
+Alcohol -OH -ol
+Carboxylic acid -COOH -anoic acid
+Ester -COO- -yl-anoate
+General formulae
+The general formula tells you the composition of any member of a whole homologous
+series of organic compound
+For example:
+All of the alkanes have the general formula CH , where n represents the number
+of carbon atoms
+This tells you that however many carbon atoms there are in the alkane, doubling this
+number and adding two will give you the number of hydrogen atoms present in the
+alkane
+General formulae can be used to work out the formula of a compound from different
+homologous series if the number of carbon atoms present is knownExaminer Tips and Tricks
+Make sure you can identify the functional group for each homologous series.
+n 2n+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+General formula of common homologous series
+Homologous Series General Formula
+Alkane CH
+Alkene CH
+Alcohol CH OH
+Carboxylic acid CH COOH
+General characteristic of homologous
+series
+Extended tier only
+All members of a homologous series have:
+The same general formula
+Same functional group
+Similar chemical properties
+Gradation in their physical properties, such as melting and boiling point
+The difference in the molecular formula between one member and the next is CHn 2n+2
+n 2n
+n 2n+1
+n 2n+1
+Worked Example
+Questions
+1. What is the formula of an alcohol that contains 5 carbon atoms?
+2. What is the formula of an alkene that contains 10 carbon atoms?
+Answers:
+1. The formula of an alcohol containing 5 carbon atoms is:
+Number of carbons = 5
+Number of hydrogen atoms (excluding in the functional group) = 2 x 5 + 1 = 11
+Formula = CH OH
+2. The formula of an alkene that contains 10 carbon atoms is:
+Number of carbons = 10
+Number of hydrogen atoms = 2 x 10 = 20
+Formula = C H5 11
+10 20
+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+These characteristics are shown below for ethanol and propanol, which belong to
+homologous series, alcohols
+Table of characteristics of ethanol and propanol
+Ethanol Propanol
+Molecular formula CHCHOH CHCHCHOH
+General formula CH OH CH OH
+Functional group  -OH -OH
+Boiling point (C)  78 973 2 3 2 2
+n 2n+1 n 2n+1
+o
+Examiner Tips and Tricks
+Make sure you learn the general formula for each homologous series.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+Saturated & Unsaturated Compounds
+Saturated & unsaturated Compounds
+What are saturated compounds?
+Saturated compounds are molecules with only single carbon-carbon bonds (C-C)
+Each carbon atom has 4 single bonds to other atoms
+Alkanes are examples of saturated compounds 
+Alkanes have the general formula CH
+The first three alkanes are:
+1. Methane, CH
+2. Ethane, CH
+3. Propane, CH
+What are unsaturated compounds?
+Unsaturated compounds are molecules with one or more carbon-carbon double bonds
+(C=C)n2n+2
+4
+2 6
+3 8
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+Each carbon atom has 4 bonds to other atoms
+But, one bond is a double bond
+Alkenes are examples of unsaturated compounds 
+Alkenes have the general formula CH
+The first three alkenes are:
+1. Ethene, CH
+2. Propene, CH
+3. Butene, CHn2n
+2 4
+3 6
+4 8
+Examiner Tips and Tricks
+Remember:
+Saturated compounds have Single bonds only. 
+Unsaturated compounds have doUble bondsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Naming Organic Compounds
+Naming organic compounds
+The names of organic compounds have two main parts: 
+the stem (sometimes called the prefix) 
+end part (or suffix)
+The stem indicates the number of carbon atoms present in the longest continuous chain
+of the compound
+Number of carbon atoms in the longest chain Part of the chemical's name
+1 meth
+2 eth
+3 prop
+4 but
+5 pent
+6 hex
+The end part of the name tells you what functional group is in the compound
+End part of the name Functional group Organic family
+ane none
+(contains only C-C bonds)Alkane
+ene C=C bond Alkene
+anol –OH Alcohol
+anoic acid –COOH Carboxylic acid
+amine –NH Amine
+-yl -anoate –COO– Ester2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+Structures of organic compounds
+Worked Example
+Name the following organic compounds:
+1 2 3
+Answers:
+1. Propene
+The longest carbon chain is 3 carbons, so the name contains prop
+The functional group is C=C, so the name contains -ene
+2. Propanol
+1. The longest chain is 3 carbons, so the name is prop
+2. The functional group is OH, so the name contains -anol
+3. Pentanol
+The longest carbon chain is 5 carbons, so the name contains pent
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+Further naming of organic compounds
+Extended tier only
+When there is more than one carbon atom where a functional group can be located it is
+important to distinguish exactly which carbon the functional group is on
+Each carbon is numbered and these numbers are used to describe where the functional
+group is
+For example: 
+Propan-1−ol is an alcohol with an -OH functional group 
+The 1 in the name indicates that the -OH group is located on the first carbon atom
+Careful: There are many times when the numbering should start from the right - this
+is to keep the numbers as low as possible in chemical names 
+In propan-1−ol the -OH group is located on the first carbon atom
+Alkanes
+As before, the number of carbon atoms gives the part of the compounds name
+Alkanes contain only single carbon-carbon bonds, C–C, which means that their name
+ends with –ane
+Some compounds, like alcohols and carboxylic acids, have –an– in their name The functional group is OH, so the name contains -anol
+Examiner Tips and Tricks
+Make sure you can draw and name the structures given above. 
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12
+--- PAGE 13 ---
+This indicates that those compounds contain only single carbon-carbon bonds, C–
+C
+ Alkenes
+As before, the number of carbon atoms gives the part of the compounds name
+Alkenes contain at least one double carbon-carbon bond, C=C, which means that their
+name ends with –ene
+The first alkene is ethene because you must have two carbons to be able to form a
+double carbon-carbon bond, C=C
+After propene, you must state the number of the first carbon that is part of the double
+carbon-carbon bond, C=C
+e.g. but-1−ene has a double carbon-carbon bond, C=C, on the first carbon in the
+chain
+But-2−ene has a double carbon-carbon bond, C=C, on the second carbon in the
+chain
+ Alcohols
+As before, the number of carbon atoms gives the part of the compounds name
+Alcohols contain an alcohol / hydroxyl group, –O–H, which means that their name ends
+with –anol
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 13
+--- PAGE 14 ---
+After ethanol, you must state the number of the carbon that has the alcohol / hydroxyl
+group, –O–H, attached
+e.g. propan-1−ol has the alcohol / hydroxyl group, –O–H, on the first carbon in the
+chain
+Propan-2−ol has the alcohol / hydroxyl group, –O–H, on the second carbon in the
+chain
+Carboxylic acids
+As before, the number of carbon atoms gives the part of the compounds name
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 14
+--- PAGE 15 ---
+Carboxylic acids contain a carboxylic acid group, –COOH, which means that their name
+ends with –anoic acid
+There is no need to number carboxylic acids because the carbon that is part of the
+carboxylic acid group is automatically the first carbon of the chain
+Esters
+Esters are one of the more challenging compounds to name
+Their name is based on the original alcohol and carboxylic acid that they were prepared
+from
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 15
+--- PAGE 16 ---
+Ester names are confusing because the name is written backwards from the way the
+structure is drawn
+Methyl methanoate
+The alcohol portion of the molecule contains the C–O single bond and is coloured
+green
+There is one carbon, so this gives the methyl part of the name
+The carboxylic acid portion contains the C=O double bond and is coloured purple
+The is one carbon, so this gives the methanoate part of the name
+Methyl ethanoate
+The alcohol portion of the molecule contains the C–O single bond and is coloured
+green
+There is one carbon, so this gives the methyl part of the name
+The carboxylic acid portion contains the C=O double bond and is coloured purple
+The are two carbons, so this gives the ethanoate part of the name
+Ethyl ethanoate
+The alcohol portion of the molecule contains the C–O single bond and is coloured
+green
+There are two carbons, so this gives the ethyl part of the name
+The carboxylic acid portion contains the C=O double bond and is coloured purple
+The are two carbons, so this gives the ethanoate part of the name
+Examiner Tips and Tricks
+Extended tier students should be able to draw the structural and displayed formulae
+for all of the compounds written above.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 16

@@ -1,0 +1,892 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+The Mole & the Avogadro Constant
+Contents
+The Mole
+Linking Moles, Mass & Mr
+Reacting Masses
+Calculating Concentration
+Titration Calculations
+Empirical & Molecular Formula
+Percentage Yield & PurityYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+The Mole
+The mole & the Avogadro Constant
+Extended tier only
+Chemical amounts are measured in moles
+The mole, symbol mol, is the SI unit of amount of substance
+One mole of a substance contains the same number of the stated particles
+This can be atoms, molecules or ions 
+One mole contains 6.02 x 10 particles; this number is known as the Avogadro
+Constant
+For example:
+One mole of sodium (Na) contains 6.02 x 10  atoms of sodium
+One mole of hydrogen (H) contains 6.02 x 10  molecules of hydrogen
+One mole of sodium chloride (NaCl) contains 6.02 x 10  formula units of sodium
+chloride
+The mass of 1 mole of a substance is known as the molar mass
+For an element, it is the same as the relative atomic mass written in grams
+For a compound, it is the same as the relative molecular or formula mass in grams
+The mole & volume of gas
+Extended tier only
+Molar volumes of gas
+Avogadro’s Law states that at the same temperature and pressure, equal amounts of
+gases occupy the same volume of space
+e.g. 1 mole of hydrogen gas occupies the same volume as 1 mole of methane gas
+At room temperature and pressure, the volume occupied by one mole of any gas was
+found to be 24dm  or 24,000cm
+This is known as the molar gas volume at RTP
+RTP stands for “room temperature and pressure” and the conditions are 20 ºC and 1
+atmosphere (atm)
+From the molar gas volume, the following formula triangles can be derived:
+ Molar gas volume (dm) formula triangle23
+23
+223
+23
+3 3
+3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+This shows the relationship between moles of gas, volume in dm  and the molar volume
+If the volume is given in cm  instead of dm , then divide by 24,000 instead of 24:
+Molar gas volume (cm) formula triangle
+This shows the relationship between moles of gas, volume in cm and the molar volume
+The formula can be used to calculate the number of moles of gases from a given volume
+or vice versa
+Simply cover the one you want and the triangle tells you what to do
+For example, to find the volume of a gas:
+Volume = Moles x Molar Volume
+Examples of Converting Moles to Volume Table
+Gas Amount (moles) Volume
+Hydrogen 3 (3 x 24) = 72 dm
+(3 x 24000) = 72000 cm
+3
+3 3
+3
+3 
+3
+3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+Carbon dioxide  0.25 (0.25 x 24) = 6 dm
+(0.25 x 24000) = 6000 cm
+Oxygen 5.4 (5.4 x 24) = 129.6 dm
+(5.4 x 24000) = 129600 cm
+Ammonia 0.02 (0.02 x 24) = 0.48 dm
+(0.02 x 24000) = 480 cm
+For example, to find the number of moles of a gas:
+Moles = Volume ÷ Molar Volume
+Examples of Converting Volume to Moles Table
+Gas Volume  Moles
+Methane 225.6 dm (225.6 ÷ 24) = 9.4 mol
+Carbon monoxide  7.2 dm (7.2 ÷ 24) = 0.3 mol
+Sulfur dioxide 960 dm (960 ÷ 24) = 40 mol
+Oxygen 1200 cm (1200 ÷ 24000) = 0.05 mol3
+3
+3
+3
+3
+3
+3
+3
+3
+3
+Examiner Tips and Tricks
+You are not expected to know the value of Avogadro's constant
+But, you do need to know the equation as well as how to use and re-arrange itYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+Linking Moles, Mass & Mr
+Linking moles, mass & Mr
+Extended tier only
+One mole of any element is equal to the relative atomic mass of that element in grams
+If you had 1 mole of carbon atoms in your hand, that number of carbon atoms would have
+a mass of 12 g (because the Aof carbon is 12)
+So, one mole of helium atoms has a mass of 4 g (Aof He is 4)
+One mole of lithium has a mass of 7 g (Aof Li is 7) and so on
+One mole of any compound is the relative molecular mass or relative formula
+mass in grams
+To find the mass of one mole of a compound, add up the relative atomic masses
+For example, carbon dioxide has an Mr of:
+(1 x C) + (2 x O)
+(1 x 12) + (2 x 16) = 44
+Moles, mass and relative mass
+The number of moles of any chemical can be calculated using:
+Moles = mass
+Mr
+We can use the following formula triangle to convert between moles, mass in grams and
+the molar mass:r 
+r 
+r 
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+Formula triangle for moles, mass and molar mass
+Calculating the number of moles of an element uses the same equation, but with relative
+atomic mass replacing M
+Calculating moles & masses
+Chemical amounts are measured in moles
+The mole, symbol mol, is the SI unit of amount of substance
+One mole of any substance contains the same number of the stated particles
+This can be atoms, molecules or ions 
+One mole contains 6.02 x 10 particles
+This number is known as the Avogadro constantWorked Example
+What is the mass of 0.250 moles of zinc?
+Answer:
+From the Periodic Table, the relative atomic mass of Zn is 65
+So, the molar mass is 65 g / mol
+The mass is calculated by moles x molar mass:
+0.250 mol x 65 g / mol = 16.25 g
+Worked Example
+How many moles are in 2.64 g of sucrose, C H O  (M = 342)?
+Answer:
+The molar mass of sucrose is 342 g / mol
+The number of moles is found by mass ÷ molar mass:
+2 .64
+342= 7.72 x 10  mol12 22 11  r
+-3
+Examiner Tips and Tricks
+Always show your workings in calculations as its easier to check for errors and you may
+pick up credit if you get the final answer wrong.
+23Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+For example:
+One mole of sodium (Na) contains 6.02 x 10  atoms of sodium
+One mole of hydrogen (H) contains 6.02 x 10  molecules of hydrogen
+One mole of sodium chloride (NaCl) contains 6.02 x 10  formula units of sodium
+chloride23
+223
+23
+Worked Example
+For magnesium chloride, MgCl, calculate the number of:
+1. Molecules in 1 mole
+2. Atoms in 1 mole
+3. Chloride ions in 1 mole
+4. Magnesium ions in 2 moles
+Answers:
+1. The formula is MgCl, so 1 mole of MgCl is:
+1 x 6.02 x 10  = 6.02 x 10  molecules 
+2. There are 3 atoms in MgCl, so 1 mole of MgCl contains:
+3 x 6.02 x 10  = 1.806 x 10  atoms
+3. There are 2 chloride ions in MgCl, so 1 mole of MgCl contains:
+2 x 6.02 x 10  = 1.204 x 10  chloride ions
+4. There is 1 magnesium ion in MgCl, so 2 mole of MgCl contains:
+2 x (1 x 6.02 x 10 ) = 1.204 x 10  magnesium ions2
+2 2
+23 23
+2 2
+23 24
+2 2
+23 24
+2 2
+23 24
+Worked Example
+In 15.7 g of water (M = 18):
+1. How many molecules are there? 
+2. How many atoms are there?
+Answers:
+The number of molecules:
+The molar mass of water is 18 g / mol
+The number of moles is found by mass ÷ molar mass
+15.7 g ÷ 18 g / mol = 0.872 mol
+There are 6.02 x 10  molecules of water in 1 mole of water
+So, in 0.872 moles of water, there are:
+6.02 x 10  x 0.872 = 5.25 x 10  molecules
+The number of atoms:r
+23
+23 23Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+In each molecule of water, there are 3 atoms (2 hydrogen atoms, one oxygen
+atom)
+So, the number of atoms in 15.7 g is:
+3 x 5.25 x 10  = 1.58 x 10  atoms23 24Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+Reacting Masses
+Reacting masses
+Extended tier only
+Chemical / symbol equations can be used to calculate:
+The moles of reactants and products 
+The mass of reactants and products
+To do this:
+Information from the question is used to find the amount in moles of the substances
+being considered
+Then, the ratio between the substances is identified using the balanced chemical
+equation
+Once the moles have been determined they can then be converted into grams using
+the relative atomic or relative formula masses
+Worked Example
+Magnesium undergoes combustion to produce magnesium oxide.
+The overall reaction that is taking place is shown in the equation below.
+2Mg (s)+O (g)  ⟶  2 MgO (s) 
+Calculate the mass of magnesium oxide that can be made by completely burning 6.0
+g of magnesium in oxygen in the following reaction:
+A(O) = 16   A(Mg) = 24
+Answer:
+1. Calculate the moles of magnesium 
+Moles = mass
+Mr = 6
+24 = 0.25
+2. Use the molar ratio from the balanced symbol equation
+2 moles of magnesium produce 2 moles of magnesium oxide
+The ratio is 1 : 1
+Therefore, 0.25 moles of magnesium oxide is produced
+3. Calculate the mass of magnesium oxide
+Mass = moles x M = 0.25 moles x (24 + 16) = 10 g2
+r r
+rYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Limiting reactants
+A chemical reaction stops when one of the reactants is used up
+The reactant that is used up first is the limiting reactant, as it limits the duration and
+hence the amount of product that a reaction can produce
+The one that is remaining is the excess reactant
+The limiting reagent is the reactant which is not present in excess in a reaction
+The amount of product is therefore directly proportional to the amount of the limiting
+reactant added at the beginning of a reaction
+Determining the limiting reactantWorked Example
+In theory, aluminium could decompose as shown in the equation below.
+2AlO   ⟶   4Al +  3O
+Calculate the maximum possible mass of aluminium, in tonnes, that can be produced
+from 51 tonnes of aluminium oxide. 
+A(O) = 16   A(Al) = 27
+Answer:
+1. Calculate the moles of aluminium oxide 
+Mass = 51 tonnes x 10 = 51 000 000 g
+M of aluminium oxide = (2 x 27) + (3 x 16) = 102
+Moles = mass
+Mr = 51000 000
+102 = 500 000
+2. Use the molar ratio from the balanced symbol equation
+2 moles of aluminium oxide produces 4 moles of aluminium 
+The ratio is 1 : 2
+Therefore, 2 x 500 000 = 1 000 000 moles of aluminium is produced
+3. Calculate the mass of aluminium 
+Mass = moles x M = 1 000 000 moles x 27 = 27 000 000 g
+Mass in tonnes = 27000 000
+106 = 27 tonnes23 2
+r r
+6
+r
+r
+Examiner Tips and Tricks
+Remember: The molar ratio of a balanced equation gives you the ratio of the amounts
+of each substance in the reaction.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+In order to determine which reactant is the limiting reagent in a reaction, we have to
+consider the amounts of each reactant used and the molar ratio of the balanced
+chemical equation
+When performing reacting mass calculations, the limiting reagent is always the number
+that should be used, as it indicates the maximum possible amount of product that can
+form
+Once all of a limiting reagent has been used up, the reaction cannot continue
+The steps are:
+1. Convert the mass of each reactant into moles by dividing by the molar masses
+2. Write the balanced equation and determine the molar ratio
+3. Look at the equation and compare the moles
+Worked Example
+9.2 g of sodium is reacted with 8.0 g of sulfur to produce sodium sulfide, NaS.
+Which reactant is in excess and which is the limiting reactant?
+Relative atomic masses (A):     Na = 23;   S = 32
+Answer:
+1. Calculate the moles of each reactant
+Moles = mass
+Mr
+Moles Na = 9 .2
+23 = 0.40
+Moles S = 8 .0
+32 = 0.25
+2. Write the balanced equation and determine the molar ratio
+2Na + S →  NaS
+So, the molar ratio of Na : S is 2 : 1
+3. Compare the moles
+To react completely 0.40 moles of Na requires 0.20 moles of S
+Since there are 0.25 moles of sulfur:
+S is in excess
+Therefore, Na is the limiting reactant2
+r
+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+Calculating Concentration
+Units of concentration
+A solute is a solid substance that dissolves into a liquid 
+The amount of solute can be expressed in grams (g) or moles (mol)
+A solvent is the liquid that a solute dissolves in 
+The amount / volume of a solvent is measured in cm or dm
+Most chemical reactions occur between solutes which are dissolved in solvents, such as
+water or an organic solvent
+A solution is the mixture formed when a solute dissolves in a solvent 
+The amount / volume of a solution measured in cm or dm
+Concentration refers to the amount of solute there is in a specific volume of the solvent
+The greater the amount of solute in a given volume, the greater the concentration
+Concentration is sometimes commonly referred to as strength
+For example, dissolving more coffee in hot water results in a stronger coffee
+Typically, concentration is expressed in terms of the amount of substance per dm
+Therefore, the units of concentration are:
+g / dm
+mol / dm
+Calculating concentration
+Extended tier only
+Calculating concentration using mass 
+The general formula to calculate the concentration in g / dm  is:
+concentration (g / dm ) = mass ofsolute (g )
+volume ofsolution (dm3)
+Concentration can also be measured in grams per cubic decimetre
+1 decimetre cubed (dm ) = 1000 cm
+1 decimetre cubed (dm ) is the same as 1 litre
+You may be given data in a question which needs to be converted from cm  to dm  or
+the other way around
+Converting cm and dm3 3
+3 3
+3
+3
+3
+3
+3
+3 3
+3
+3 3
+3 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12
+--- PAGE 13 ---
+To go from cm  to dm divide by 1000. To go from dm  to cm multiply by 1000
+Calculating concentration using moles
+It is more useful to a chemist to express concentration in terms of moles per unit volume
+rather than mass per unit volume
+Concentration can therefore be expressed in moles per decimetre cubed and
+calculated using the following equation:
+concentration (mol /dm3) =number ofmoles ofsolute (mol )
+volume ofsolution (dm3)
+We can modify the concentration formula to include moles
+The units in the answer can be written as mol / dm (this can also be written as mol
+dm )
+You may have to convert from g / dm  into mol / dm and vice versa depending on the
+question
+To go from g / dm  to mol / dm
+Divide by the molar mass in grams
+3 3  3 3 
+Worked Example
+A student dissolved 10 g of sodium hydroxide, NaOH, in 2 dm  of distilled water.
+Calculate the concentration of the solution in g / dm .
+Answer:
+Write down the information you are given in the question:
+Mass of solute: 10 g
+Volume of solution: 2 dm
+Calculate the concentration:
+Concentration = mass ofsolute ( )g
+volume ( )dm3
+Concentration = 10g
+2dm3 = 5 g / dm3
+3
+3
+3
+3 
+-3
+3 3 
+3 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 13
+--- PAGE 14 ---
+To go from mol / dm  to g / dm
+Multiply by the molar mass in grams
+Some students find formula triangles help them to understand the relationship:
+The concentration-moles formula triangle can help you solve these problems3 3
+Worked Example
+Calculate the amount of solute, in moles, present in 2.5 dm  of a solution whose
+concentration is 0.2 mol / dm .
+Answer:
+Write down the information you are given in the question:
+Concentration of solution: 0.2 mol / dm
+Volume of solution: 2.5 dm
+Calculate the number of moles:
+Moles = concentration x volume
+Moles = 0.2 x 2.5 = 0.5 mol3
+3
+3
+3
+Worked Example
+Calculate the concentration of a solution of sodium hydroxide, NaOH, in mol / dm ,
+when 80 g is dissolved in 500 cm of water.
+Relative atomic masses, A:  Na = 23;   H = 1;   O = 16
+Answer:3
+3 
+rYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 14
+--- PAGE 15 ---
+Calculate the M of NaOH:
+23 + 16 + 1 = 40
+Determine the number of moles of NaOH:
+40 g = 1 mole
+So, 80 g = 2 moles
+Convert cm  to dm :
+500
+1000 = 0.5 dm
+Calculate the concentration:
+Concentration = moles
+volume
+Concentration = 2
+0 .5 = 4 mol / dmr
+3 3
+3
+3
+Worked Example
+25.0 cm  of 0.050 mol / dm  sodium carbonate was completely neutralised by
+20.00 cm  of dilute hydrochloric acid. Calculate the concentration in mol / dm  of the
+hydrochloric acid.
+NaCO  + 2HCl →  2NaCl + HO + CO
+Answer:
+Calculate the moles of sodium carbonate:
+Moles of NaCO  = concentration x volume
+Remember: The volume needs to be in dm
+Moles of NaCO  = 0.05 x 25 .0
+1000 = 0.00125
+Calculate the moles of hydrochloric acid:
+The balanced symbol equation shows that 1 mole of NaCO  reacts with 2
+moles of HCl
+So, 0.00125 moles of NaCO  reacts with 0.00250 moles of HCl
+Calculate the concentration of hydrochloric acid:
+Concentration = moles
+volume
+Remember: The volume needs to be in dm
+20 cm  ÷ 1000 = 0.02 dm
+Concentration = 0 .00250
+0 .02 = 0.125 mol / dm3 3
+3 3
+2 3 2 2
+2 3
+3
+2 3
+2 3
+2 3
+3
+3 3
+3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 15
+--- PAGE 16 ---
+Examiner Tips and Tricks
+Remember: Always convert the units from cm  to dm  by dividing by 1000.3 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 16
+--- PAGE 17 ---
+Titration Calculations
+Titration calculations
+Extended tier only
+Titrations are a method of analysing the concentration of solutions
+Acid-base titrations are one of the most important kinds of titrations
+Titrations can determine exactly how much alkali is needed to neutralise a quantity of
+acid – and vice versa
+You may be asked to calculate:
+The moles present in a given amount
+The concentration or volume required to neutralise an acid or a base
+Once a titration is completed and the average titre has been calculated, you can
+calculate the unknown variable using the formula triangle as shown below
+Formula triangle showing the relationship between concentration, number of moles and
+volume of liquid
+Worked Example
+A solution of 25.0 cm  of hydrochloric acid was titrated against a solution of 0.100
+mol/dm  NaOH. 
+12.1 cm of NaOH was required for a complete reaction.
+Determine the concentration of the acid.3
+3
+3 Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 17
+--- PAGE 18 ---
+Answer:
+Step 1: Write the equation for the reaction:
+HCl (aq) + NaOH (aq) →  NaCl (aq) + HO (l)
+Step 2: Calculate the number of moles of the NaOH
+Moles = (volume
+1000) x concentration
+Moles of NaOH = 0.012 dm  x 0.100 mol / dm = 1.21 x 10  mol
+Step 3: Deduce the number of moles of the acid
+Since the acid reacts in a 1:1 ratio with the alkali,  the number of moles of HCl is
+also 1.21 x 10  mol
+This is present in 25.0 cm  of the solution (25.0 cm  = 0.025 dm )
+Step 4: Find the concentration of the acid
+Concentration = moles
+volume ( )dm3
+Concentration of HCl = 1 .21 ×10−3mol
+0 .025 dm3= 0.0484 mol/dm2
+3 3  –3
+–3
+3 3 3
+3
+Worked Example
+25.00 cm of 0.15 mol / dm  barium hydroxide, Ba(OH), was required to neutralise
+12.80 cm  of nitric acid, HNO  , during a titration. Calculate the concentration of
+HNO  that was used. Give your answer to 2 decimal places.
+Ba(OH) (aq) + 2HNO  (aq) →  Ba(NO ) (aq) + 2HO (l)
+Answer:
+Step 1: Calculate the number of moles of barium hydroxide 
+Moles of barium hydroxide = concentration x volume (dm ) = 0.15 x 0.025 =
+3.75 x 10 mols
+Step 2: Using the equation, calculate the number of moles of nitric acid 
+Moles of nitric acid = 3.75 x 10 x 2 = 7.5 x 10
+The number of moles must be multiplied by 2 due to the 1:2 ratio
+Step 3: Calculate the concentration of nitric acid
+Concentration of nitric acid = 7 .5 ×10−3
+0 .0128= 0.59 mol / dm  to 2 dp
+Remember to convert cm  to dm  by dividing by 1000 3  32
+33
+3
+2 3 32 2
+3
+–3 
+–3  -3
+3
+3 3
+Worked ExampleYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 18
+--- PAGE 19 ---
+Calculating volume
+Calculate the volume of 0.50 mol / dm  nitric acid, HNO , required to neutralise
+25.00 cm of 0.80 mol / dm  potassium hydroxide, KOH. Give your answer in cm .
+KOH (aq) + HNO  (aq) →  KNO  (aq) + HO (l)
+Answer:
+Step 1: Calculate the number of moles of potassium hydroxide
+Moles of potassium hydroxide = concentration x volume (dm ) = 0.80 x 0.025
+= 0.02mols
+Step 2: Using the equation, calculate the number of moles of nitric acid 
+Moles of nitric acid = 0.02 mols
+The ratio is 1:1 so the number of moles of nitric acid is the same
+Step 3: Calculate the volume of nitric acid in cm
+Volume of nitric acid =moles
+concentration=  0 .02
+0 .50 = 0.040 dm
+Volume of nitric acid =0.040 dm  x 1000 = 40 cm33
+3 3 3
+3 3 2
+3
+3 
+3
+3 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 19
+--- PAGE 20 ---
+Empirical & Molecular Formula
+Calculating empirical & molecular
+formulae
+Extended tier only
+As previously discussed in Empirical Formulae & Formulae of Ionic Compounds:
+The empiricalformula is the simplest whole number ratio of the atoms of each element
+present in one molecule or formula unit of the compound
+E.g. the empirical formula of ethanoic acid is CHO
+How to calculate empirical formulae
+Empirical formula calculations are very methodical
+Use a table and the following steps to complete an empirical formula calculation:
+1. Write the element
+2. Write the value given for each element
+This may be given as a mass, in g, or as a percentage
+There are exam questions where you are required to calculate the value of one
+of the elements
+3. Write the relative atomic mass of each element
+4. Calculate the moles of each element
+Moles = mass
+Ar
+5. Calculate the ratio of elements
+Divide all the moles by the smallest number of moles
+If you get a ratio that does not have whole numbers, you multiply by an
+appropriate number to make all the values into whole numbers
+6. Write the final empirical formula2
+Worked Example
+A sample of a compound was found to contain 10 g of hydrogen and 80 g of oxygen.
+Calculate the empirical formula of this compound.
+A (H) = 1   A (O) = 16 r rYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 20
+--- PAGE 21 ---
+Answer:
+1. Element H O
+2. Value 10 80
+3. Relative atomic mass 1 16
+4. Moles = mass
+Ar10
+1 = 1080
+16 = 5
+5. Ratio (divide by smallest) 10
+5 = 25
+5 = 1
+6. Answer The empirical formula is HO2
+Worked Example
+Carbohydrate X was analysed and found to contain 31.58% carbon and 5.26%
+hydrogen by mass.
+Find the empirical formula of carbohydrate X.
+A(H) = 1   A(C) = 12   A(O) = 16
+Answer:
+A carbohydrate contains carbon, hydrogen and oxygen
+The percentages do not add up to 100%, which means that you need to calculate the
+percentage of oxygen needs to be calculated
+Percentage of oxygen = 100 - 31.58 - 5.26 = 63.16%
+1. Element C H O
+2. Value 31.58 5.26 63.16
+3. Relative atomic mass 12 1 16
+4. Moles = mass
+Ar31 .58
+12 = 2.635 .26
+1 = 5.2663 .16
+16 = 3.95
+5. Ratio (divide by smallest) 2 .63
+2 .63 = 15 .26
+2 .63 = 23 .95
+2 .63 = 1.5
+5. Whole number ratio 1 x 2 = 2 2 x 2 = 4 1.5 x 2 = 3
+6. Answer The empirical formula is CHOr  r  r 
+2 4 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 21
+--- PAGE 22 ---
+How to calculate molecular formula
+Molecular formula gives the actual numbers of atoms of each element present in the
+formula of the compound
+Table showing the relationship between empirical and molecular formulae
+Compound Empirical formula Molecular formula
+Methane CH CH
+Ethane CH CH
+Ethene CH CH
+Benzene CH CH
+To calculate the molecular formula:
+1. Find the relative formula mass of the empirical formula
+Add the relative atomic masses of all the atoms in the empirical formula
+2. Use the following equation:
+relative formula mass ofmolecular formula
+relative formula mass ofempirical formula
+3. Multiply the number of each element present in the empirical formula by the number
+from step 2 to find the molecular formulaExaminer Tips and Tricks
+The molar ratio must be a whole number.
+If you don't get a whole number when calculating the ratio of atoms in an empirical
+formula, such as 1.5, multiply that and the other ratios to achieve whole numbers.
+4 4
+3 2 6
+2 2 4
+6 6
+Worked Example
+The empirical formula of X is CH S
+The relative formula mass (M) of X is 180.
+Calculate the molecular formula of X.
+A (C) = 12      A (H) = 1      A (S) = 32
+Answer:4 10 1
+r 
+r r rYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 22
+--- PAGE 23 ---
+Deducing formulae of hydrated salts
+A hydrated salt is a crystallised salt that contains water molecules as part of its structure
+The formula of a hydrated salt shows the water molecules, e.g. CuSO •2HO
+The • symbol shows that the water present is water of crystallisation
+The formula of hydrated salts can be determined experimentally by:
+Weighing a sample of the hydrated salt
+Heating it until the water of crystallisation has been driven off
+This is achieved by heating until a constant mass
+Re-weighing the anhydrous salt
+From the results, you can determine the mass of anhydrous salt and the mass of the
+water of crystallisation
+Applying a similar approach to deducing empirical formulae, the formula of the hydrated
+salt can be calculated
+How to calculate water of crystallisation
+The steps for empirical formula can be adapted for hydrated salt / water of crystallisation
+calculations 
+Instead of writing elements, write the two components of a hydrated salt
+The salt
+Water
+Instead of writing relative atomic mass, write the relative molecular / formula mass of
+the salt and water
+Use a table and the following steps to complete the calculation:
+1. Write the salt and water
+2. Write the value given for the salt and water 1. Calculate the relative formula mass of the empirical formula:
+M=  (12 x 4) + (1 x 10) + (32 x 1)   =   90
+2. Divide the relative formula mass of X by the relative formula mass of empirical
+formula:
+180 / 90 = 2
+3. Multiply for the molecular formula:
+The number of atoms of each elements should be multiplied by 2
+(C ) + (H ) + (S )
+Molecular formula of X = CH Sr 
+4 x 2 10 x 2 1 x 2
+8 20 2
+4 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 23
+--- PAGE 24 ---
+There are exam questions where you are required to calculate one of these
+values
+3. Write the relative molecular / formula mass of the salt and water
+4. Calculate the moles of the salt and water
+Moles = mass
+Mr
+5. Calculate the ratio salt : water 
+Divide all the moles by the smallest number of moles
+The calculation should give a ratio of 1 salt : x water
+6. Write the final hydrated salt formula
+Worked Example
+11.25 g of hydrated copper sulfate, CuSO .xHO, is heated until it loses all of its water
+of crystallisation.
+It is re-weighed and its mass is 7.19 g.
+Calculate the formula of the hydrated copper(II) sulfate.
+A (Cu) = 63.5      A (S) = 32      A (O) = 16     A (H) = 1
+Answer:
+1. Salt and water CuSO HO
+2. Value 7.19 11.25 - 7.19
+= 4.06
+3. M 63.5 + 32 + (16 x 4)
+= 159.5(1 x 2) + 16
+= 18
+4. Moles = mass
+Mr7 .19
+159 .5 = 0.0454 .06
+18 = 0.226
+5. Salt : water ratio 0 .045
+0 .045 = 10 .226
+0 .045 = 5
+6. Formula of hydrated salt The formula is CuSO •5HO4 2
+r r r r
+4 2
+r
+4 2
+Examiner Tips and Tricks
+The specification is not clear about whether deducing the formula of hydrated salts is
+required.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 24
+--- PAGE 25 ---
+However, it is an application of deducing empirical formulae so it is worth knowing
+how to do this.
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 25
+--- PAGE 26 ---
+Percentage Yield & Purity
+Calculating percentage yield,
+percentage by mass & percentage purity
+Extended tier only
+Percentage yield
+Yield is the term used to describe the amount of product you get from a reaction
+For economic reasons, the objective of every chemical producing company is to have as
+high a percentage yield as possible to increase profits and reduce costs and waste
+In practice, you never get 100% yield in a chemical process for several reasons
+These include:
+Some reactants may be left behind in the equipment
+The reaction may be reversible and in these reactions a high yield is never possible
+as the products are continually turning back into the reactants
+Some products may also be lost during separation and purification stages such as
+filtration or distillation
+There may be side reactions occurring where a substance reacts with a gas in the air
+or an impurity in one of the reactants
+Products can also be lost during transfer from one container to another
+How to calculate percentage yield
+Percentage yield compares the actual yield to the theoretical yield
+The equation for percentage yield is:
+percentage yield = actualyield
+theoreticalyield×100
+Actual yield is the recorded amount of product obtained
+Theoretical yield is the amount of product that would be obtained under perfect
+practical and chemical conditions
+Typically, this involves a reacting mass calculation based on the balanced symbol
+equation 
+Worked ExampleYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 26
+--- PAGE 27 ---
+How to calculate percentage composition by mass 
+The percentage composition of any compound is a way to express the mass of each
+element as a percentage of the total mass of the compound
+The equation for percentage composition is:
+percentage composition of an element =
+totalmassoftheelementinthecompound
+relativeformulamassofthecompound×100
+For example, in water:
+Water is a simple molecule with the chemical formula HO
+So, water is made of two hydrogen (H) atoms and one oxygen (O) atom
+From the Periodic Table, the relative atomic mass of:
+Hydrogen = 1
+Oxygen = 16
+Therefore, the total mass of water is:
+(2 × 1) + 16 = 18
+To find the percentage composition of hydrogen:
+Percentage of hydrogen = 2 ×1
+18 × 100 = 11.1%
+Similarly, the percentage composition of oxygen is:Copper(II) sulfate may be prepared by the reaction of dilute sulfuric acid with
+copper(II) oxide. A student prepared 1.6 g of dry copper(II) sulfate crystals.
+Calculate the percentage yield if the theoretical yield is 2.0 g.
+Answer
+Actual yield of copper(II) sulfate = 1.6 g
+Percentage yield of copper(II) sulfate = 1 .6
+2 .0 x 100 = 80%
+Examiner Tips and Tricks
+You are expected to remember the equation for percentage yield
+If you remember it incorrectly and get a percentage yield greater than 100%,
+then you have made an error!
+The most common error is to divide the theoretical yield by the actual yield
+In this case, you just need to swap the numbers around in your calculation
+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 27
+--- PAGE 28 ---
+Percentage of oxygen = 1 ×16
+18 × 100 = 88.9%
+Note: The total percentage by mass of all the elements should add up to 100%, e.g.
+11.1% + 88.9% = 100%
+Worked Example
+Calculate the percentage by mass of iron in iron(III) oxide, FeO .
+Answer:
+From the Periodic Table, the relative atomic masses are:
+Fe = 56
+Oxygen = 16 
+The total mass of iron in iron(III) oxide is:
+2 x 56 = 112
+The total mass of iron(III) oxide is:
+(2 × 56) + (3 × 16) = 160
+The equation for percentage composition is:
+Percentage composition = total mass ofelement
+total mass ofcompound × 100
+So, the percentage composition of iron in iron(III) oxide is:
+Percentage of iron = 112
+160 × 100 = 70%2 3
+Worked Example
+The chemical formula of the fertiliser ammonium nitrate is NHNO . Calculate the
+percentage by mass of nitrogen in ammonium nitrate.
+Answer:
+From the Periodic Table, the relative atomic masses are:
+Nitrogen = 14
+Hydrogen = 1
+Oxygen = 16 
+Careful: There are two nitrogen atoms in ammonium nitrate
+The total mass of nitrogen in ammonium nitrate is:
+2 x 14 = 28
+The total mass of ammonium nitrate is:
+(1 x 14) + (4 × 1) + (1 x 14) + (3 × 16) = 80
+The equation for percentage composition is:4 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 28
+--- PAGE 29 ---
+How to calculate percentage purity
+A pure substance has nothing else mixed with it
+Often, the product you are trying to obtain may become contaminated with unwanted
+substances such as unreacted reactants, catalysts and other impurities
+To equation to calculate percentage purity is:
+percentage purity = massofpuresubstance
+totalmassofsubstancex100Percentage Composition = total mass ofelement
+total mass ofcompound × 100
+So, the percentage composition of nitrogen in ammonium nitrate is:
+Percentage of nitrogen = ( ) 2 ×14
+80 × 100 = 35%
+Examiner Tips and Tricks
+Make sure you calculate the percentage composition using the total mass of the
+element.
+For example, a common mistake with ammonium nitrate is doing the
+calculation for only one atom of nitrogen.
+This would lose a mark in an exam
+Show ALL your working out. If you make a mistake in the calculation, you could still
+score a mark for your workings.
+Worked Example
+A sample of lead(II) bromide was made. It weighed 15 g.
+The sample was found to be impure and only contained 13.5 g of lead(II) bromide. 
+Calculate the percentage purity of the lead(II) bromide.
+Answer:
+The mass of the pure substance is 13.5 g
+The total mass of the substance is 15 g
+Percentage purity = mass ofpure substance
+total mass ofsubstancex100
+Percentage purity = 13 .5
+15×100  = 90% Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 29
+--- PAGE 30 ---
+Examiner Tips and Tricks
+All of these calculations are to find a percentage so don't forget to multiply by
+100 to convert your answer to a percentage.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 30

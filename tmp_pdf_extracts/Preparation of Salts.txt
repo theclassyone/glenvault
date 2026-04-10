@@ -1,0 +1,246 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Preparation of Salts
+Contents
+Preparing Soluble Salts
+Preparing Insoluble Salts
+Solubility Rules
+Hydrated & Anhydrous SaltsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+Preparing Soluble Salts
+Preparing soluble salts
+How to name a salt
+The name of salt has two parts:
+1. The first part comes from the metal, metal oxide or metal carbonate used in the
+reaction
+2. The second part comes from the acid
+The name of the salt can be determined by looking at the reactants
+For example, hydrochloric acid always produces salts that end in chloride and
+contain the chloride ion, Cl
+Other examples:
+Sodium hydroxide reacts with hydrochloric acid to produce sodium chloride
+Zinc oxide reacts with sulfuric acid to produce zincsulfate
+What is a salt?
+A salt is a compound that is formed when the hydrogen atom in an acid is replaced by a
+metal or ammonium ion
+For example, replacing H in HCl with potassium gives potassium chloride, KCl
+Salts have many uses including:
+Fertilisers
+Batteries
+Cleaning products
+Healthcare products
+Fungicides
+The method used depends on:
+The solubility of the salt being prepared
+Whether the base is insoluble or soluble (alkali)
+Preparing soluble salts
+There are two main methods of preparing a soluble salt:
+Method A: Using excess solid reactant
+This includes three reactions:-Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+1. Using excess metal
+2. Using excess insoluble base
+3. Using excess insoluble carbonate
+Method B: Using an alkali (by titration)
+This is for soluble bases such as sodium hydroxide
+The method used depends on:
+Whether the base is insoluble or soluble (alkali)
+Whether a metal is used
+Method A: Using excess solid reactant
+This method is used when the reactant is a solid in excess. Any unreacted solid is removed by
+filtration, then the salt is crystallised.
+Method A1: Using excess metal
+This is for metals that react with dilute acids
+1. Add dilute acid to a beaker
+2. Add the metal in small pieces while stirring until no more reacts
+This means that the metal is in excess
+3. Filter the mixture to remove the excess metal
+4. Transfer the filtrate (salt solution) to an evaporating basin
+5. Heat the evaporating basin gently until the solution is concentrated
+Check the solution is saturated by dipping a cold, glass rod into the solution and
+seeing if crystals form on the end
+6. Leave the basin in a warm place to crystallize
+7. If necessary, decant any excess liquid
+8. Dry the crystals with filter paper
+Example reaction - preparing magnesium sulfate crystals:
+magnesium + sulfuric acid →  magnesium sulfate + hydrogen
+Mg (s) + HSO  (aq) →  MgSO  (aq) + H (g)
+Method A2: Using excess insoluble base
+This is for insoluble bases such as metal oxides
+1. Warm dilute acid gently in a beaker
+2. Add the insoluble base slowly while stirring until no more reacts
+This means that the insoluble base is in excess2 4 4 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+3. Filter the mixture to remove the excess insoluble base
+4. Transfer the filtrate (salt solution) to an evaporating basin
+5. Heat the evaporating basin gently until the solution is concentrated
+Check the solution is saturated by dipping a cold, glass rod into the solution and
+seeing if crystals form on the end
+6. Leave the basin in a warm place to crystallize
+7. If necessary, decant any excess liquid
+8. Dry the crystals with filter paperYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+Example reaction - preparing copper(II) sulfate:
+copper(II) oxide + sulfuric acid →  copper(II) sulfate + water
+CuO (s) + HSO  (aq) →  CuSO  (aq) + HO (l)
+Method A3: Using excess insoluble carbonate
+This is for metal carbonates that do not dissolve in water
+The method is exactly the same as using excess insoluble base:
+Warm dilute acid gently in a beaker
+Add the insoluble carbonate slowly while stirring until no more reacts (carbonate in
+excess)
+Filter to remove the excess insoluble carbonate
+Transfer the filtrate (salt solution) to an evaporating basin
+Heat the evaporating basin gently until the solution is concentrated
+Leave to crystallize, decant any excess liquid, and dry the crystals
+Example reaction - preparing calcium chloride:
+calcium carbonate + hydrochloric acid →  calcium chloride + carbon dioxide + water
+CaCO  (s) + 2HCl (aq) →  CaCl (aq) + CO (g) + H2O (l)
+Method B: Using an alkali (by titration)
+This is for soluble bases such as sodium hydroxide
+Diagram showing the preparation of soluble salts 
+2 4 4 2
+3 2 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+1. Use a pipette to place alkali in a conical flask
+2. Add a few drops of indicator (e.g. phenolphthalein)
+3. Fill a burette with the acid and record the starting volume
+4. Add the acid slowly while swirling until the indicator changes colour (end point)
+Record the final volume
+5. Repeat the titration without indicator, using the same measured volume of acid
+6. Heat the neutral solution in an evaporating basin until concentrated
+Check the solution is saturated by dipping a cold, glass rod into the solution and
+seeing if crystals form on the end
+7. Leave the basin in a warm place to crystallize
+8. If necessary, decant any excess liquid
+9. Dry the crystals with filter paperYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+Example reaction - preparing sodium chloride crystals:
+sodium hydroxide + hydrochloric acid →  sodium chloride + water
+NaOH (aq) + HCl (aq) →  NaCl (aq) + HO (l)
+Diagram showing the apparatus needed to prepare a salt by titration
+2
+Examiner Tips and Tricks
+Use Method B (titration) if the base is soluble (alkali)
+Use Method A (excess solid) if adding a solid in excess, then filtering and crystallising:
+A1 for excess metal
+A2 for excess insoluble base
+A3 for excess insoluble carbonateYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Preparing Insoluble Salts
+Preparing insoluble salts
+Extended tier only
+Insoluble salts can be prepared using a precipitation reaction
+The solid salt obtained is the precipitate
+To successfully use this method:
+The solid salt (precipitate) being formed must be insoluble in water
+The reactants must be soluble
+Using two soluble reactantsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+Diagram showing the filtration of the mixture to remove the precipitate
+Method
+Make aqueous solutions of two soluble salts
+Mix together using a stirring rod in a beaker
+Filter to remove the precipitate from the mixture
+Wash the precipitate with distilled water to remove traces of other solutions
+Leave to dry (for example in a warm oven)
+Example: Preparation of pure, dry, solid lead(II) sulfate using a
+precipitation reaction
+Dissolve lead(II) nitrate and potassium sulfate in water
+Mix together using a stirring rod in a beaker
+Filter to remove the precipitate from the mixture
+Wash the precipitate with distilled water to remove traces of potassium nitrate solution
+Leave to dry (for example in a warm oven)
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12
+--- PAGE 13 ---
+lead(II) nitrate + potassium sulfate →  lead(II) sulfate + potassium nitrate
+Pb(NO ) (aq) + KSO  (aq) →  PbSO  (s) + 2KNO  (aq)32 2 4 4 3Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 13
+--- PAGE 14 ---
+Solubility Rules
+Solubility rules
+Salts are prepared by different methods, depending on whether the salt is soluble or
+insoluble so it is important to know the solubility of salts
+Solubility of the common salts
+Salts Soluble Insoluble
+Sodium, potassium
+and ammonium All None
+Nitrates All None
+Chlorides Most are soluble Silver and lead(II)
+Sulfates Most are soluble Barium, calcium
+and lead(II)
+Carbonates Carbonates of sodium, potassium and
+ammoniumMost are
+insoluble
+Hydroxides Hydroxides of sodium, potassium and
+ammonium (calcium hydroxide is sparingly
+soluble)Most are
+insolubleYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 14
+--- PAGE 15 ---
+Hydrated & Anhydrous Salts
+Hydrated & anhydrous salts
+When salts are being prepared, some water can be retained within the structure of the
+salt during the crystallisation process 
+Salts that contain water within their structure are called hydrated salts
+Anhydrous salts are those that contain no water in their structure
+A common example is copper(II) sulfate which crystallises forming the salt hydrated
+copper(II) sulfate, which is blue
+When it is heated, the water from its structure is removed, forming anhydrous copper(II)
+sulfate, which is white
+The hydrated salt has been dehydrated to form the anhydrous salt
+This reaction can be reversed by adding water to anhydrous copper(II) sulfate
+hydrated copper(II) sulfate ⇌  anhydrous copper(II) sulfate + water
+Water of crystallisation
+Extended tier only
+Water molecules included in the structure of some salts during the crystallisation
+process are known as water of crystallisation
+A compound that contains water of crystallisation is called a hydrated compound
+When writing the chemical formula of hydrated compounds, the water of crystallisation
+is separated from the main formula by a dot:
+Hydrated copper(II) sulfate is CuSO·5HO
+Hydrated cobalt(II) chloride is CoCl·6HO
+The formula shows the number of moles of water contained within one mole of the
+hydrated salt:
+Hydrated copper(II) sulfate, CuSO·5HO, contains 5 moles of water in 1 mole of
+hydrated salt
+A compound which doesn’t contain water of crystallisation is called an anhydrous
+compound:
+Anhydrous copper(II) sulfate is CuSO
+Anhydrous cobalt(II) chloride is CoCl
+The conversion of anhydrous compounds to hydrated compounds is reversible by
+heating the hydrated salt:
+Anhydrous to hydrated salt:4 2
+2 2
+4 2
+4
+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 15
+--- PAGE 16 ---
+CuSO  + 5HO→ CuSO·5HO
+Hydrated to anhydrous salt (by heating):
+CuSO·5HO →  CuSO  + 5HO 
+Hydrated copper(II) sulfate and anhydrous copper(II) sulfate
+Diagram showing the dehydration of hydrated copper(II) sulfate4 2 4 2
+4 2 4 2
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 16

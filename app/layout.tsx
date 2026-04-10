@@ -4,6 +4,8 @@ import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { ThemeSwitcher } from "@/components/ThemeSwitcher";
 import { Credits } from "@/components/Credits";
+import { PomodoroTimer } from "@/components/PomodoroTimer";
+import { NoiseProvider } from "@/lib/noiseContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -16,7 +18,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BulkPapers | Your CAIE Past Paper Gateway",
+  title: "GlenVault | Your CAIE Past Paper Gateway",
   description: "Access IGCSE, O Level, AS, and A2 Level past papers with ease.",
 };
 
@@ -32,9 +34,12 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <ThemeProvider>
-          {children}
-          <ThemeSwitcher />
-          <Credits />
+          <NoiseProvider>
+            {children}
+            <PomodoroTimer />
+            <ThemeSwitcher />
+            <Credits />
+          </NoiseProvider>
         </ThemeProvider>
       </body>
     </html>

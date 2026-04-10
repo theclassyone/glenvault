@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(cd \"C:/Users/wasif/OneDrive/Desktop/teehee/03 Projects/bulkpapers\" && npm run build 2>&1)"
+    ]
+  }
+}

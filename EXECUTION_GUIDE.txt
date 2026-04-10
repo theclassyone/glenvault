@@ -1,0 +1,168 @@
+================================================================================
+PHYSICS PDF TABLE OF CONTENTS EXTRACTION - EXECUTION GUIDE
+================================================================================
+
+Due to environment limitations, please follow these steps on your system:
+
+================================================================================
+STEP 1: INSTALL PDFPLUMBER (if not already installed)
+================================================================================
+
+Open Command Prompt (cmd.exe) or PowerShell and run:
+
+    pip install pdfplumber
+
+Or if that doesn't work:
+
+    python -m pip install pdfplumber
+
+================================================================================
+STEP 2: RUN THE EXTRACTION SCRIPT
+================================================================================
+
+Option A: Use the Batch File (Recommended for Windows)
+-------------------------------------------------------
+Simply double-click the file:
+    D:\Projects\GlenVault\EXTRACT_PHYSICS_TOC.bat
+
+This batch file will:
+- Check if Python is installed
+- Install pdfplumber if needed
+- Run the extraction script
+- Display the results
+
+Option B: Run Python Directly
+-----------------------------
+Open Command Prompt and run:
+
+    cd D:\Projects\GlenVault
+    python direct_toc_extractor.py
+
+Option C: Run the Original Script
+---------------------------------
+    python D:\Projects\GlenVault\toc_extractor_standalone.py
+
+================================================================================
+STEP 3: VERIFY OUTPUT
+================================================================================
+
+After running the script, check for the output file:
+    D:\Projects\GlenVault\PHYSICS_TOC_EXTRACTION.txt
+
+This file will contain formatted TOC entries for all 18 Physics PDFs.
+
+================================================================================
+FILES PROVIDED
+================================================================================
+
+1. direct_toc_extractor.py
+   - Clean, minimal extraction script
+   - No subprocess calls, direct pdfplumber usage
+   - Best for debugging
+
+2. EXTRACT_PHYSICS_TOC.bat
+   - Windows batch file runner
+   - Auto-installs dependencies
+   - Double-click to run
+
+3. toc_extractor_standalone.py
+   - Original standalone script
+   - Auto-installs pdfplumber
+   - Comprehensive error handling
+
+4. extract_physics_toc_final.py
+   - Full-featured extraction script
+   - Detailed progress output
+   - Saved in project root
+
+================================================================================
+EXPECTED OUTPUT FORMAT
+================================================================================
+
+PDF: Energy Sources.pdf
+Subtopics:
+- Formation and Origin of Fossil Fuels
+- Combustion of Fossil Fuels
+- Nuclear Fuel
+- Renewable Energy Sources
+- Solar Energy
+- Wind Energy
+- Hydroelectric Power
+- Geothermal Energy
+- Tidal and Wave Energy
+
+PDF: Energy Work and Transfers.pdf
+Subtopics:
+- Work and Energy
+- Types of Energy
+- Energy Transfers
+- Energy Conservation
+- Efficiency
+...
+
+================================================================================
+PDFS TO PROCESS (18 total)
+================================================================================
+
+1.  Energy Sources.pdf
+2.  Energy Work and Transfers.pdf
+3.  General Properties of Waves.pdf
+4.  Kinetic Particle Model of Matter.pdf
+5.  Light.pdf
+6.  Mass, Weight And Density.pdf
+7.  Moments.pdf
+8.  Momentum.pdf
+9.  Motion.pdf
+10. Physical Quantities & Measurement.pdf
+11. Pressure.pdf
+12. Radioactivity.pdf
+13. Simple Phenomena of Magnetism.pdf
+14. Sound.pdf
+15. Stars and The Universe.pdf
+16. The Nuclear Model of the Atom.pdf
+17. Thermal Properties and Temperature.pdf
+18. Transfer of Thermal Energy.pdf
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "python: command not found"
+Solution: 
+- Install Python from https://www.python.org
+- Make sure to check "Add Python to PATH" during installation
+- Restart your command prompt after installing Python
+
+Problem: "No module named 'pdfplumber'"
+Solution:
+- Run: pip install pdfplumber
+- Or: python -m pip install pdfplumber --user
+
+Problem: File permissions error
+Solution:
+- Run Command Prompt as Administrator
+- Or save output to a different location (modify OUTPUT path in script)
+
+Problem: "File not found" errors for PDFs
+Solution:
+- Verify PDFs are in: D:\Projects\GlenVault\pdfstoconvertintonotes\PHYSICS
+- Check PDF filenames match exactly (case-sensitive on some systems)
+
+================================================================================
+TECHNICAL DETAILS
+================================================================================
+
+The extraction script:
+1. Reads the first 10 pages of each PDF
+2. Searches for "Contents" or "Table of Contents" heading
+3. Extracts subtopic titles (removes page numbers and dots)
+4. Filters out invalid entries (too short, all dots, etc.)
+5. Saves formatted output to PHYSICS_TOC_EXTRACTION.txt
+
+Extraction logic:
+- Minimum subtopic length: 3 characters
+- Maximum pages scanned: 10 (first 10 pages of each PDF)
+- Pattern matching: Case-insensitive "Contents" heading detection
+- Cleanup: Removes page numbers, dots, whitespace
+
+================================================================================

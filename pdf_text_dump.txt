@@ -1,0 +1,177 @@
+--- Page 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Extraction of Metals
+Contents
+Extraction of Metals
+Extraction of Iron from Hematite
+Extraction of Aluminium from BauxiteYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- Page 2 ---
+Extraction of Metals
+Extraction of Metals
+Metals and ores
+The Earth’s crust contains metals and metal compounds
+Useful metals are often chemically combined with other substances in rocks called ores
+A metal ore is a rock that contains enough of the metal to make it worthwhile
+extracting
+Why extraction is a reduction process
+Many metal ores are oxides
+Extracting the metal involves removing oxygen from the compound
+This means extraction is a reduction process
+Examples of oxide ores include:
+Iron ore: hematite
+Aluminium ore: bauxite
+Unreactive metals may be found native
+Some very unreactive metals are found as uncombined elements
+This is because they do not easily react with other substances
+These are called native metals
+Examples include gold and platinum
+How the reactivity series links to extraction
+The position of a metal in the reactivity series affects how difficult it is to extract
+The higher a metal is in the reactivity series, the more difficult it is to extract from its ore
+Metals above carbon must be extracted using electrolysis
+The most common example of a metal extracted by electrolysis is aluminium
+Metals below carbon can be extracted by heating with carbon or carbon monoxide
+A common example of a metal extracted by heating with carbon / carbon monoxide
+is iron in the blast furnace
+Metals lower in the reactivity series are easier to obtain than metals higher up the series
+The extraction method depends on the position of a metal in
+the reactivity seriesYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- Page 3 ---
+Metal Method of Extraction
+Most reactive
+Potassium Extracted by electrolysis of molten compounds (chlorides or oxides)
+Large amount of electricity required so expensive processSodium
+Lithium
+Calcium
+Magnesium
+Aluminium
+Carbon
+Zinc Extracted by heating with a reducing agent such as carbon or carbon
+monoxide
+Iron
+Hydrogen
+Copper Very unreactive metals
+Often found as the uncombined element or require little processing to
+extractSilver
+Gold
+Least reactiveYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- Page 4 ---
+Extraction of Iron from Hematite
+Extraction of iron from hematite
+Iron is extracted in a large container called a blast furnace from its ore, hematite 
+Modern blast furnaces produce approximately 10,000 tonnes of iron per day 
+The blast furnace
+Diagram showing the carbon extraction of iron
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- Page 5 ---
+The raw materials: iron ore (hematite), coke (an impure form of carbon), and limestone
+are added into the top of the blast furnace
+Hot air is blown into the bottom
+Zone 1
+Coke burns in the hot air to form carbon dioxide
+The reaction is exothermic and provides heat for the furnace
+carbon + oxygen →  carbon dioxide
+Zone 2
+At high temperatures, carbon (coke) reacts with carbon dioxide to form carbon
+monoxide.
+Carbon monoxide is the main reducing agent in the furnace.
+carbon + carbon dioxide →  carbon monoxide
+Zone 3
+Carbon monoxide reduces the iron(III) oxide to iron
+Iron is extracted by reduction because oxygen is removed from iron(III) oxide
+The molten iron collects at the bottom of the furnace and is tapped off
+iron(III) oxide + carbon monoxide  →   iron + carbon dioxide
+Limestone (calcium carbonate) is added to the furnace to remove impurities in the ore
+The calcium carbonate in the limestone thermally decomposes to form calcium
+oxide
+calcium carbonate →  calcium oxide + carbon dioxide
+The calcium oxide formed reacts with the silicon dioxide, which is an impurity in the iron
+ore, to form calcium silicate
+This melts and collects as a molten slag floating on top of the molten iron, which is
+tapped off separately
+calcium oxide + silicon dioxide →   calcium silicate
+Examiner Tips and Tricks
+For Core students, the symbol equations are not needed for the different reactions
+involved in the extraction of iron from hematite.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- Page 6 ---
+Equations for extraction of iron from
+hematite
+Extended tier only
+Zone 1
+The burning of carbon (coke) to provide heat and produce carbon dioxide:
+C (s)  +  O (g)  →   CO (g)
+Zone 2
+The reduction of carbon dioxide to carbon monoxide:
+CO (g)  +  C (s)  →   2CO (g)
+Zone 3
+The reduction of iron(III) oxide by carbon monoxide:
+FeO  (s)  +  3CO (g)   →   2Fe (s)  +  3CO (g)
+The thermal decomposition of calcium carbonate (limestone) to produce calcium oxide:
+CaCO  (s)  →   CaO (s)  +  CO (g)
+The formation of slag:
+CaO (s)  +  SiO (s)  →   CaSiO (l)2 2
+2
+23 2
+3 2 
+2 3 Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- Page 7 ---
+Extraction of Aluminium from Bauxite
+Extraction of aluminium from bauxite
+Aluminium is a reactive metal, above carbon in the reactivity series 
+Its main ore, is bauxite, which contains aluminium oxide
+Aluminium is higher in the reactivity series than carbon, so it cannot be extracted by
+reduction using carbon
+Instead, aluminium is extracted by electrolysis
+The electrolysis of aluminium
+Diagram showing the extraction of aluminium by electrolysis
+The process of aluminium extraction by
+electrolysis
+Extended tier only 
+Examiner Tips and Tricks
+If you are a Core student, you do not need to explain the process of extraction of
+aluminium by electrolysis.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- Page 8 ---
+Bauxite is first purified to produce aluminium oxide, AlO
+Aluminium oxide is then dissolved in molten cryolite 
+This is because aluminium oxide has a melting point of over 2000 °C which would
+use a lot of energy and be very expensive
+The resulting mixture has a lower melting point without interfering with the reaction
+The mixture is placed in an electrolysis cell, made from steel, lined with graphite
+The graphite lining acts as the negative electrode, with several large graphite blocks as
+the positive electrodes
+At the cathode (negative electrode): 
+Aluminium ions gain electrons (reduction) 
+Molten aluminium forms at the bottom of the cell
+The molten aluminium is siphoned off from time to time and fresh aluminium oxide is
+added to the cell
+Al +  3e →  Al 
+At the anode (positive electrode):
+Oxide ions lose electrons (oxidation)
+Oxygen is produced at the anode:
+2O→   O  + 4e
+The overall equation for the reaction is:
+2AlO  → 4Al  +  3O
+The carbon in the graphite anodes reacts with the oxygen produced to produce CO
+C (s) + O  (g)  →   CO  (g)
+As a result the anode wears away and has to be replaced regularly
+A lot of electricity is required for this process of extraction, this is a major expense2 3
+3+ -  
+2− 2-
+2 3 2
+2
+2 2
+Examiner Tips and Tricks
+Use OIL RIG to remember whether oxidation or reduction has occurred at the
+electrodes:Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- Page 9 ---
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9

@@ -1,0 +1,271 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Reactivity Series & Corrosion of Metals
+Contents
+Reactivity Series
+Explaining Reactivity
+Rusting of Iron
+Galvanising & Sacrificial ProtectionYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+Reactivity Series
+Reactivity series
+What is the reactivity series of metals?
+The chemistry of the metals is studied by analysing their reactions with water and acids
+Based on these reactions a reactivity series of metals can be produced
+The series can be used to place a group of metals in order of reactivity based on the
+observations of their reactions with water and acids
+The non-metals hydrogen and carbon are also included in the reactivity series as they
+are used to extract metals from their oxides
+Reactivity series order
+The order of the reactivity series is:
+Potassium
+Sodium
+Calcium
+Magnesium
+Aluminium
+Carbon (non-metal)
+Zinc
+Iron
+Hydrogen (non-metal)
+Copper
+Silver
+Gold
+How to remember the reactivity series
+The order of this reactivity series can be memorised using the following mnemonic 
+“Please send cats, monkeys and cute zebras into hot countries signed Gordon"
+Reactivity Series Mnemonic
+Metal AbbreviationYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+Most reactive
+Potassium P - Please
+Sodium S - send
+Calcium C - cats,
+Magnesium M - monkeys,
+Aluminium A - and
+Carbon C - cute
+Zinc Z - zebras
+Iron I - into
+Hydrogen H - hot
+Copper C - countries
+Silver S - signed
+Gold G - Gordan
+Least reactive
+Reaction of metals with cold water
+Potassium, sodium and calcium react with cold water to form a metal hydroxide and
+hydrogen gas:
+metal + water →   metal hydroxide + hydrogen
+Potassium
+Reacts violently with cold water
+potassium + water →   potassium hydroxide + hydrogen
+2K (s) + 2HO (l) →  2KOH (aq) + H (g)
+Sodium
+Reacts quickly with cold water
+sodium + water →   sodium hydroxide + hydrogen2 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+2Na (s) + 2HO (l) →  2NaOH (aq) + H (g)
+Calcium
+Reacts less strongly with cold water
+calcium + water →   calcium hydroxide + hydrogen
+Ca (s) + 2HO (l) →  Ca(OH) (aq) + H (g)
+Reactions of metals with steam
+Magnesium does not react much with cold water but reacts with steam to form a metal
+oxide and hydrogen gas:
+magnesium + steam →  magnesium oxide + hydrogen
+Mg (s) + HO (g)  →   MgO (s) + H (g)
+Reaction with dilute hydrochloric acid
+Metals above hydrogen in the reactivity series react with dilute hydrochloric acid
+The more reactive the metal then the more vigorous the reaction will be
+Metals that are placed high on the reactivity series such as potassium and sodium
+are very dangerous and react explosively with acids
+Metals below hydrogen in the reactivity series do not react with dilute hydrochloric acid
+When hydrochloric acid reacts with a metal it forms a salt and hydrogen gas:
+metal + acid ⟶  salt + hydrogen
+Metals reacting with dilute hydrochloric acid
+Metals that do react with dilute hydrochloric acid include:
+1. Magnesium
+magnesium + hydrochloric acid →  magnesium chloride + hydrogen
+Mg (s) + 2HCl (aq) →  MgCl (aq) + H (g)
+2. Zinc
+zinc + hydrochloric acid →  zinc chloride + hydrogen
+Zn (s) + 2HCl (aq) →  ZnCl (aq) + H (g)
+3. Iron
+iron + hydrochloric acid →  iron(II) chloride + hydrogen
+Fe (s) + 2HCl (aq) →  FeCl (aq) + H (g)
+Metals that do not react with dilute hydrochloric acid
+Metals that do not react with dilute hydrochloric acid include:2 2
+2 2 2
+2 2
+2 2
+2 2
+2 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+1. Copper
+copper + dilute hydrochloric acid →  no reaction
+2. Silver
+silver + dilute hydrochloric acid →  no reaction
+3. Gold
+gold + dilute hydrochloric acid →  no reaction
+The more reactive the metal, the more vigorous the reaction with dilute hydrochloric
+acid is
+Deducing the order of reactivity
+The order of reactivity of metals can be deduced by making experimental observations
+The more vigorous the reaction, the more reactive the metal
+If two metals both react with water, the more vigorous reaction shows the more reactive
+metal
+If metals do not react with water, their order can be deduced from their reactions with
+dilute hydrochloric acid
+Temperature change can also be used
+The greater the temperature change in a reaction involving a metal, the more
+reactive the metal isYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+Explaining Reactivity
+Explaining reactivity
+Extended tier only 
+Metal atoms form positive ions by loss of electrons when they react with other
+substances
+The tendency of a metal to lose electrons is a measure of how reactive the metal is
+A metal that is high up on the series loses electrons easily and is thus more reactive than
+one which is lower down on the series
+Displacement reactions between metals and
+aqueous solutions of metal salts
+Any metal will displace another metal that is below it in the reactivity series from a
+solution of one of its salts
+This is because more reactive metals lose electrons and form ions more readily than less
+reactive metals, making them better reducing agents
+The less reactive metal is a better electron acceptor than the more reactive metal, thus
+the less reactive metal is reduced 
+OILRIG: reduction is gain of electrons
+Magnesium + copper sulfate
+Magnesium is a reactive metal and can displace copper from a copper sulfate solution
+Magnesium loses its electrons more easily and the ion of the less reactive metal, copper,
+will gain these electrons to form elemental copper
+This is easily seen as the more reactive metal slowly disappears from the
+solution, displacing the less reactive metal
+magnesium + copper sulfate →  magnesium sulfate + copper
+Mg (s) + CuSO (aq) →  MgSO  (aq) + Cu (s)
+The blue colour of the CuSO solution fades as colourless magnesium sulfate solution is
+formed
+Copper coats the surface of the magnesium and also forms solid metal which falls to the
+bottom of the beaker
+The reaction between magnesium and copper sulfate4 4
+4 Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+Diagram showing the colour change when magnesium displaces copper from copper
+sulfate
+By combining different metals and metal salts solutions it is possible to come up with a
+relative reactivity order
+Metal Solutions Displacement Table
+Mixture Products Equation for Reaction 
+Magnesium and iron(II)
+sulfateMagnesium sulfate and
+ironMg + FeSO  → MgSO  + Fe
+Zinc and iron chloride  Zinc chloride and iron Zn + FeCl → ZnCl + Fe
+Iron and silver nitrate Iron(II) nitrate and silver Fe + AgNO  → Fe(NO ) +
+2Ag
+ Copper and iron(II) chloride No reaction ------
+Silver and copper(II) sulfate  No reaction ------
+Zinc and magnesium
+chlorideNo reaction  ------
+From this table we can deduce the order of reactivity:
+Magnesium and zinc are both more reactive than iron but magnesium is more
+reactive than zinc
+4 4
+2 2
+3 32Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+Copper and silver are both less reactive than iron but silver is less reactive than
+copper
+The order of reactivity of the metals tested can be therefore be deduced as:
+Mg > Zn > Fe > Cu > Ag
+Reactivity of aluminium
+Aluminium is high in the reactivity series, but in reality, it does not react with water and the
+reaction with dilute acids can be quite slow
+This is because it reacts readily with oxygen, forming a protective layer of aluminium
+oxide which is very thin
+This layer prevents reaction with water and dilute acids, so aluminium can behave as if it is
+unreactiveYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+Rusting of Iron
+Rusting of iron
+What is rusting?
+Rusting is a chemical reaction between iron, water and oxygen
+Rust is the reddish-brown compound product called hydrated iron(III) oxide
+Both oxygen and water must be present for rusting to occur
+Steel, which contains iron, also rusts under the same conditions
+During rusting, iron is oxidised 
+iron +  water + oxygen   →   hydrated iron(III) oxide 
+ Investigating rusting
+To investigate the conditions required for rusting, prepare three test tubes as shown in
+the diagram
+The oil layer in the 2nd tube keeps out air and the water has been boiled so that no air is
+left in it
+The calcium chloride in the 3rd tube is used to remove any moisture in the air
+After a few days, the iron nail in the 1st tube will be the only nail to show signs of rust
+Requirements for rusting 
+Diagram showing the requirements of oxygen and water for rust to occur: only the nail
+exposed to both air and water rusts
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Rust prevention methods
+Rust can be prevented by coating iron or steel with barriers that prevent the iron from
+coming into contact with water and oxygen
+However, if the coatings are removed or scratched, the iron or steel is once again
+exposed to water and oxygen and will rust
+Table to show common barrier methods
+Common barrier methods
+Grease Oil 
+Paint Plastic
+Examiner Tips and Tricks
+Only iron or steel (an alloy made from iron) can rust. If any other metal oxidises in air
+causing the metal to break down, you should say that the metal has corroded.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+Galvanising & Sacrificial Protection
+Galvanising & sacrificial protection
+Extended tier only
+Sacrificial Protection
+Iron can be prevented from rusting using the reactivityseries
+A more reactive metal can be attached to a less reactive metal
+The more reactive metal will oxidise and therefore corrode first, protecting the less
+reactive metal from corrosion
+Zinc bars on the side of steel ships
+Diagram to show the use of zinc bars on the sides of steel ships as a method of sacrificial
+protection
+Zinc is more reactive than iron therefore will lose its electrons more easily than iron and is
+oxidised more easily:
+Zn →  Zn  + 2e
+The iron is less reactive therefore will not lose its electrons as easily so it is not oxidised;
+the zinc is sacrificed to protect the steel
+The zinc blocks do not need to cover the whole hull
+As long as they are electrically connected to the steel, they can protect nearby
+areas
+They are often placed on edges and joints where corrosion is most likely.
+For continued protection, the zinc bars have to be replaced before they completely
+corrode
+2+ -Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+Galvanising
+Galvanising is a process where the iron to be protected is coated with a layer of zinc
+This can be done by electroplating or dipping it into molten zinc
+ZnCO  is formed when zinc reacts with oxygen and carbon dioxide in the air and protects
+the iron by the barrier method
+If the coating is damaged or scratched, the iron is still protected from rusting by
+sacrificialprotection3
+Examiner Tips and Tricks
+You maybe asked to explain why a metal is/is not suitable as a method of preventing
+an iron/steel object from rusting. Remember that if it is higher in the reactivity series
+than iron, it will be suitable for sacrificial protection as it will be oxidised instead of
+iron. If it is lower in the reactivity series than iron, it would not be suitable as iron would
+be oxidised, causing it to rust.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12

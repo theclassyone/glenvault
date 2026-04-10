@@ -1,0 +1,204 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Polymers
+Contents
+Polymers
+Addition & Condensation Polymers
+Plastics & their Disposal
+ProteinsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+Polymers
+Polymers: the basics
+Polymers are large molecules built up from many smaller molecules called monomers
+Each monomer is joined to the next by covalent bonds
+Examples of polymers include:
+Poly(ethene)
+PVC
+Nylon
+Addition polymerisation
+Poly(ethene) is formed by the addition polymerisation of ethene monomers
+Ethene is an alkene, so it contains a carbon–carbon double bond (C=C)
+Monomers join together to form long chains (polymers)Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+During addition polymerisation:
+The C=C double bond in each monomer breaks
+The monomers join together to form a long-chain polymer
+Only one product is formed
+Many ethene monomers join together to form poly(ethene)
+Poly(ethene) is formed by addition polymerisation using ethene monomersYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+Addition & Condensation Polymers
+Addition polymers
+Extended tier only
+Addition polymers are formed by the joining up of many monomers and only occur in
+monomers that contain C=C bonds
+One of the bonds in each C=C bond breaks and forms a bond with the adjacent
+monomer 
+The polymer formed will only contain single bonds
+Many polymers can be made by the addition of alkene monomers
+Others are made from alkene monomers with different atoms attached to the monomer
+such as chlorine or a hydroxyl group
+The name of the polymer is deduced by putting the name of the monomer in brackets
+and adding poly- as the prefix
+For example if propene is the alkene monomer used, then the name is poly(propene)
+Poly(ethene) is formed by the addition polymerisation of ethene monomers
+Deducing the polymer from the monomer 
+Polymer molecules are very large compared with most other molecule
+Repeat units are used when displaying the formula
+To draw a repeat unit:
+Change the double bond in the monomer to a single bond in the repeat unit
+Add a continuation bond to each end of the repeat unit
+The bonds on either side of the polymer must extend outside the brackets
+(these are called extension or continuation bonds)
+A small subscript n is written on the bottom right hand side to indicate a large
+number of repeat units
+Add on the rest of the groups in the same order that they surrounded the double
+bond in the monomer
+Examples of some addition polymersYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+The repeat unit for the polymer should have an n in the bottom right hand corner
+Deducing the monomer from the polymer
+To deduce the monomer from the polymer:
+Identify the repeating unit in the polymer
+Change the single bond in the repeat unit to a double bond in the monomer
+Remove the bond from each end of the repeat unit 
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+Th monomer has been identified, a double bond added and the atoms drawn in
+Condensation polymers
+Extended tier only
+Condensation polymers are formed when two different monomers are linked together
+with the removal of a small molecule, usually water
+This is a key difference between condensation polymers and addition polymers:
+Addition polymerisation forms the polymer molecule only
+Condensation polymerisation forms the polymer molecule and
+one water molecule per linkage
+The monomers have two functional groups present, one on each end
+The functional groups at the ends of one monomer react with the functional group on
+the end of the other monomer, in so doing creating long chains of alternating
+monomers, forming the polymer
+Forming nylon 
+Nylon is a polyamide made from dicarboxylic acid monomers (a carboxylic with a -
+COOH group ateither end) and diamines (an amine with an -NH group ateither end)
+Each -COOH group reacts with another -NH group on another monomer
+An amide linkage is formed with the subsequent loss of onewater molecule per link
+Forming nylonExaminer Tips and Tricks
+You could be asked to draw the repeat unit for any given monomer and vice versa.
+You would only need to draw the structure of one monomer if you have been given the
+polymer.
+2
+2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+Nylon is a polyamide formed from a dicarboxylic acid and a diamine
+The structure of nylon can be represented by drawing out the polymer using boxes to
+represent the carbon chains
+Diagram showing a section of nylon
+Forming polyesters
+PET or polyethylene terephthalate to give its full name,is a polyester made from
+dicarboxylic acid monomers (a carboxylic with a -COOH group at either end) and diols
+(alcohol with an -OH group at either end)
+Each -COOH group reacts with another -OH group on another monomer
+An ester linkage is formed with the subsequent loss of one water molecule per link
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+For every ester linkage formed in condensation polymerisation, one molecule of water is
+formed from the combination of a proton (H) and a hydroxyl ion (OH)
+PET is also used in synthetic fibres as is sold under the trade name of terylene
+Forming PET
+PET is a polyester formed from a dicarboxylic acid and a diol
+The structure of PET can be represented by drawing out the polymer using boxes to
+represent the carbon chains
+This can be done for all polyesters+ –
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+Diagram showing a section of PET
+Examiner Tips and Tricks
+You don't need to know the detailed chemical structure of PET, just the symbolic
+drawing showing the alternating blocks and the linking ester group. Be careful not to
+exactly repeat the linking group in nylon or PET; the link alternates by reversing the
+order of the atoms, rather like a mirror image.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Plastics & their Disposal
+Plastics & their disposal
+Plastics are made from polymers
+Many polymers are chemically unreactive, which means that they are non-
+biodegradable
+This means that the disposal of plastics can cause environmental issues
+Incineration
+Polymers release a lot of heat energy when they burn and produce carbon dioxide,
+which is a greenhouse gas that contributes to climate change
+Some polymers release toxic fumes when they burn
+An example of this is poly(vinylchloride), which releases toxic hydrogen chloride gas
+when burned
+If incinerated by incomplete combustion, carbon monoxide will be produced which is a
+toxic gas
+Polluting oceans 
+Plastic waste is accumulating in oceans and causing huge disruptions to marine life
+Landfills
+Waste polymers are disposed of in landfill sites
+But, this takes up valuable land
+Most polymers are non-biodegradable
+This means that micro-organisms, such as decomposers, cannot break them down
+This causes sites to quickly fill upYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+PET re-polymerisation
+Extended tier only
+PET stands for polyethylene terephthalate
+This is a common polymer used to make things like plastic bottles
+It is a condensation polymer consisting of repeating ester units
+So, PET is a type of polyester, like terylene
+One of the problems with recycling polymers is that the conditions needed to break
+them down, which are usually high temperatures and pressures, can degrade the
+monomers making them unusable for re-polymerisation
+PET is relatively easy to convert back into the monomers
+It can be depolymerised either using enzymes or by chemical methods
+Enzymes present in microbes breakdown the PET into the original monomers
+The same can be achieved using solvents a catalyst and mild heating
+The monomers are recovered and be re-polymerised into new PET
+This saves on resources and energy, reducing the carbon footprint of the production
+process
+The re-polymerisation of PET
+Disposal of polymers is an environmental problemYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+The breakdown of PET into its two monomers takes place using enzymes or chemical
+catalysts and mild conditionsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12
+--- PAGE 13 ---
+Proteins
+Proteins
+Extended tier only
+Proteins are an example of condensation polymers 
+They are formed from amino acid monomers joined together by amide links
+Amino acids are small molecules containing NH and COOH functional groups
+Due to containing amide links and being found in biological systems, proteins are known
+as natural polyamides
+In proteins, the amide links are known as peptide links
+There are twenty common amino acids, each differing by their side chain, represented
+by R
+General structure of an amino acid 
+Proteins can contain between 60 and 600 of these amino acids in different orders 
+These are the monomers which polymerise to form the protein
+The formation of a protein2
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 13
+--- PAGE 14 ---
+A protein is produced by a condensation polymerisation reaction
+The structure of proteins can be represented using the following diagram whereby the
+boxes represent the carbon chains
+Diagram showing a section of protein
+Examiner Tips and Tricks
+For your exam, you are only required to draw proteins using the boxes representing
+the carbon chains. Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 14

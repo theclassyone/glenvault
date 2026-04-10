@@ -5,6 +5,47 @@ export interface ParsedContent {
 
 const IMAGE_TOKEN_REGEX = /<([a-z0-9_./-]+\.(?:png|jpg|jpeg|gif|webp|svg))>/gi;
 
+const normalizeChemistryText = (expression: string): string =>
+  expression
+    .replace(/\u00a0/g, " ")
+    .replace(/Â/g, "")
+    .replace(/â†’|→/g, "->")
+    .replace(/â‡’|⇒/g, "=>")
+    .replace(/â†”|↔|â‡Œ|⇌/g, "<->")
+    .replace(/âˆ’|−/g, "-")
+    .replace(/\s+/g, " ")
+    .trim();
+
+const formatChemistryExpression = (expression: string): string => {
+  const placeholders: string[] = [];
+  const stash = (html: string): string => {
+    const index = placeholders.push(html) - 1;
+    return `@@CHEM_${index}@@`;
+  };
+
+  let formatted = normalizeChemistryText(expression)
+    .replace(
+      /([A-Za-z0-9)\]])\s*(\^?\d*[+-])(?=(?:\s|$|[+=),;]))/g,
+      (_, tokenEnd: string, charge: string) => `${tokenEnd}${stash(`<sup>${charge.replace(/^\^/, "")}</sup>`)}`
+    )
+    .replace(/\be\s*([+-])(?=(?:\s|$|[+=),;]))/g, (_, charge: string) => `e${stash(`<sup>${charge}</sup>`)}`)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+
+  formatted = formatted.replace(/\^([0-9]*[+-])/g, "<sup>$1</sup>");
+  formatted = formatted.replace(/(?<=[a-zA-Z\])])(\d+)/g, "<sub>$1</sub>");
+  formatted = formatted.replace(/(?<=\))(\d+)/g, "<sub>$1</sub>");
+  formatted = formatted.replace(/\((aq|s|l|g)\)/gi, '<span class="text-foreground/60">($1)</span>');
+
+  formatted = formatted.replace(/&lt;-&gt;/g, "&rightleftharpoons;");
+  formatted = formatted.replace(/-&gt;/g, "&rarr;");
+  formatted = formatted.replace(/=&gt;/g, "&rArr;");
+  formatted = formatted.replace(/@@CHEM_(\d+)@@/g, (_, i: string) => placeholders[Number(i)] ?? "");
+
+  return `<span class="font-serif text-foreground/90">${formatted}</span>`;
+};
+
 const formatMathExpression = (expression: string): string => {
   let formatted = expression
     .trim()
@@ -138,7 +179,7 @@ export const parseMarkdown = (
     seenHeadingIds.set(baseId, seenCount + 1);
     const id = seenCount === 0 ? baseId : `${baseId}-${seenCount + 1}`;
     const headingClass = headingClassByLevel[level] ?? headingClassByLevel[6];
-    return `<h${level} id="${id}" class="${headingClass}">${headingText}</h${level}>`;
+    return `<h${level} id="${id}" class="${headingClass}" style="scroll-margin-top: 5rem;">${headingText}</h${level}>`;
   });
 
   // Handle Tables
@@ -167,6 +208,19 @@ export const parseMarkdown = (
     </div>`;
   });
 
+  html = html.replace(/\.cc\s*([\s\S]+?)\s*cc\./g, (match: string, expression: string, offset: number) => {
+    const content = formatChemistryExpression(expression);
+    const beforeMatch = html.substring(Math.max(0, offset - 20), offset);
+    const afterMatch = html.substring(offset + match.length, Math.min(html.length, offset + match.length + 20));
+    const isBlockStart = /\n\s*$/.test(beforeMatch) || offset === 0 || /^\s*$/.test(beforeMatch.trimStart());
+    const isBlockEnd = /^\s*\n/.test(afterMatch) || offset + match.length === html.length || /^\s*$/.test(afterMatch.trimEnd());
+    
+    if (isBlockStart && isBlockEnd) {
+      return `<div class="my-4 text-center text-foreground/90">${content}</div>`;
+    } else {
+      return content;
+    }
+  });
   html = html.replace(/\*\*(.+?)\*\*/g, '<strong class="font-semibold text-foreground">$1</strong>');
   html = html.replace(/\*(.+?)\*/g, '<em class="italic">$1</em>');
   html = html.replace(/`(.+?)`/g, '<code class="bg-accent px-1.5 py-0.5 rounded text-sm font-mono text-primary">$1</code>');

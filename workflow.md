@@ -1,9 +1,9 @@
 (JUST TO BE CLEAR - THIS IS JUST A BASE! WORK AND DIRECTION MAY CHANGE WITH FURTHER PROMPTS!)
 (THE PROJECT IS NOT FOR MARKETTING OR PUBLIC USE - THIS IS ONLY FOR ONE SCHOOL)
 
-BulkPapers – Aim & Goals
+GlenVault – Aim & Goals
 1. Core Aim
-BulkPapers aims to become a centralized, accessible learning platform for students studying under CAIE (Cambridge Assessment International Education) At Glenrich International by providing:
+GlenVault aims to become a centralized, accessible learning platform for students studying under CAIE (Cambridge Assessment International Education) At Glenrich International by providing:
 📄 Easy access to past examination papers
 📝 High-quality, structured study notes
 All in one place, with a focus on simplicity, clarity, and accessibility.
@@ -14,7 +14,7 @@ Scattered resources across multiple websites
 Difficulty finding reliable and organized notes
 Limited access to free, high-quality revision material
 Poor user experience when navigating existing platforms
-BulkPapers exists to eliminate these friction points.
+GlenVault exists to eliminate these friction points.
 
 3. Primary Goals
 3.1 Centralization
@@ -47,11 +47,11 @@ Select level → choose resource → start learning
 Avoid unnecessary complexity
 
 4. Product Philosophy
-BulkPapers is built on the idea that:
+GlenVault is built on the idea that:
 “Students shouldn’t struggle to find resources — they should focus on understanding them.”
 
 5. Long-Term Vision
-To evolve BulkPapers into a complete exam preparation ecosystem, including:
+To evolve GlenVault into a complete exam preparation ecosystem, including:
 Subject and topic-based notes
 Smart search and filtering
 Personalized study tools (bookmarks, tracking)
@@ -59,20 +59,20 @@ Interactive and visual learning features
 
 6. Role of CLIs in Achieving This
 Each CLI contributes directly to this goal:
-Opencode → Builds the system that delivers content reliably
+Codex → Builds the system that delivers content reliably
 Gemini → Ensures the content is clear, readable, and user-friendly
 Copilot → Strengthens code quality and scalability
 QA & Debug → Guarantees a smooth, error-free experience
 
 7. Final Definition
-BulkPapers is not just a repository of files.
+GlenVault is not just a repository of files.
 It is a:
 Student-first learning platform designed to make exam preparation simpler, faster, and more effective through structured resources and clean delivery.
 
-BulkPapers – CLI Responsibility System (v4 Final)
+GlenVault – CLI Responsibility System (v4 Final)
 7. CLI Responsibility System (FINAL STRUCTURE)
 
-7.1 Opencode CLI (PRIMARY ENGINEER – FULL STACK)
+7.1 Codex CLI (PRIMARY ENGINEER – FULL STACK)
 Role:
 The main developer and system owner
 Responsibilities:
@@ -122,10 +122,10 @@ Constraints
 
 7.3 Copilot CLI (DEVELOPER SUPPORT ENGINE)
 Role:
-A support engineer assisting Opencode, handling smaller scoped technical tasks.
+A support engineer assisting Codex, handling smaller scoped technical tasks.
 Responsibilities:
 Code Quality & Refactoring
-Clean up code written by Opencode
+Clean up code written by Codex
 Improve structure & readability
 TypeScript & Safety
 Add:
@@ -176,7 +176,7 @@ Stabilize rendering
 Ensure smooth UX
 
 8. Updated Development Workflow
-1. Opencode
+1. Codex
    → Builds full system (core logic + integration)
 
 2. Gemini
@@ -203,7 +203,7 @@ Dedicated QA + debugging role
 CLI
 Role
 Focus
-Opencode
+Codex
 Full Stack Engineer
 Core system + integration
 Gemini

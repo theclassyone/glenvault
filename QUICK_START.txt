@@ -1,0 +1,107 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║           PHYSICS PDF EXTRACTION - QUICK START GUIDE (1 MINUTE READ)           ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+🎯 WHAT YOU NEED TO DO (Choose ONE):
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║ OPTION 1: EASIEST - Double Click (Windows)                                    ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+1. Open Windows File Explorer (Win + E)
+2. Go to: D:\Projects\GlenVault\
+3. Find: run_physics_extraction.bat
+4. Double-click it
+5. Wait for the window to close
+6. DONE! Check physics_pdfs_extracted_text.txt
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║ OPTION 2: Command Prompt                                                      ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+1. Press Win + R
+2. Type: cmd
+3. Press Enter
+4. Copy and paste this:
+   cd D:\Projects\GlenVault && python pdf_extraction_helper.py
+5. Press Enter
+6. Wait for it to finish
+7. DONE!
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║ OPTION 3: Python IDE (VS Code, PyCharm, etc.)                                 ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+1. Open your IDE
+2. Open: D:\Projects\GlenVault\pdf_extraction_helper.py
+3. Click "Run" button
+4. Wait for completion
+5. DONE!
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+⚡ REQUIREMENTS:
+
+✓ Python 3.6+ (usually already installed)
+✓ That's it! (Libraries will auto-install)
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+📁 WHAT WILL BE CREATED:
+
+✓ physics_pdfs_extracted_text.txt (All 18 PDFs combined in one file)
+✓ tmp_pdf_extracts/ folder with 18 individual .txt files
+✓ Both ready to use for study notes, search, or further processing
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+🕐 HOW LONG:
+
+~3-12 minutes depending on your computer and PDF sizes
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+❓ ANY PROBLEMS?
+
+If Python isn't recognized:
+  → Install from python.org
+  → Or use full path: C:\Python312\python.exe pdf_extraction_helper.py
+
+If a library is missing:
+  → The script auto-installs it! Just let it run.
+
+If it seems frozen:
+  → Large PDFs take time. Wait 2-5 minutes.
+  → Press Ctrl+C to cancel if needed.
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+✅ SUCCESS MEANS:
+
+✓ All 18 files processed
+✓ physics_pdfs_extracted_text.txt created (2-5 MB)
+✓ Readable text content
+✓ No error messages
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+📚 DETAILED GUIDES:
+
+For more info, read these files:
+  • README_PDF_EXTRACTION.md (Complete guide)
+  • EXTRACTION_STATUS.md (Project details)
+  • FINAL_REPORT.txt (Full comprehensive report)
+
+═══════════════════════════════════════════════════════════════════════════════════
+
+🚀 READY? START HERE:
+
+    python D:\Projects\GlenVault\pdf_extraction_helper.py
+
+OR just double-click:
+
+    D:\Projects\GlenVault\run_physics_extraction.bat
+
+═══════════════════════════════════════════════════════════════════════════════════

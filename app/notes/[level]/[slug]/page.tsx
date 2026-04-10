@@ -4,6 +4,8 @@ import { getNoteBySlug } from "@/lib/notesService";
 import { extractHeadings } from "@/lib/notesParser";
 import NotesRenderer from "@/components/NotesRenderer";
 import TableOfContents from "@/components/TableOfContents";
+import AppHeader from "@/components/ui/AppHeader";
+import ReadingProgress from "@/components/ui/ReadingProgress";
 
 interface NotePageProps {
   params: Promise<{ level: string; slug: string }>;
@@ -29,42 +31,20 @@ export default async function NotePage({ params }: NotePageProps) {
 
   return (
     <div className="min-h-screen bg-background text-foreground selection:bg-primary/20">
-      <header className="sticky top-0 z-50 border-b border-border/40 bg-background/60 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <div className="flex items-center gap-4">
-            <Link href={`/notes/${level}`} className="group flex items-center justify-center h-10 w-10 rounded-xl bg-accent hover:bg-primary hover:text-white transition-all">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="m15 18-6-6 6-6"/></svg>
-            </Link>
-            <Link href="/dashboard" className="group flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-white transition-transform group-hover:scale-110">
-                <span className="text-xl font-bold italic">B</span>
-              </div>
-            </Link>
-            <div className="h-6 w-px bg-border/40" />
-            <nav className="flex items-center gap-2 text-xs font-black uppercase tracking-widest">
-              <Link href="/dashboard" className="text-foreground/40 hover:text-foreground transition-colors">
-                Dashboard
-              </Link>
-              <span className="text-foreground/20">/</span>
-              <Link href="/notes" className="text-foreground/40 hover:text-foreground transition-colors">
-                Notes
-              </Link>
-              <span className="text-foreground/20">/</span>
-              <Link
-                href={`/notes/${level}`}
-                className="text-foreground/40 hover:text-foreground transition-colors"
-              >
-                {levelName}
-              </Link>
-              <span className="text-foreground/20">/</span>
-              <span className="text-primary italic truncate max-w-[150px]">{note.title}</span>
-            </nav>
-          </div>
-        </div>
-      </header>
+      <ReadingProgress noteId={`${level}/${slug}`} />
+      <AppHeader
+        showBackButton
+        backHref={`/notes/${level}`}
+        breadcrumbs={[
+          { label: "Dashboard", href: "/dashboard" },
+          { label: "Notes", href: "/notes" },
+          { label: levelName, href: `/notes/${level}` },
+          { label: note.title },
+        ]}
+      />
 
-      <main className="mx-auto max-w-7xl px-6 py-20 lg:flex lg:gap-16">
-        <article className="flex-1 animate-fade-up">
+      <main className="mx-auto max-w-7xl px-6 py-20 lg:flex lg:gap-16 page-enter">
+        <article className="flex-1 animate-slide-up">
           <header className="mb-20 pb-12 border-b border-border/40">
             <div className="flex items-center gap-3 mb-8">
               <span className="rounded-xl bg-primary/10 px-4 py-2 text-[10px] font-black uppercase tracking-widest text-primary">
@@ -102,7 +82,7 @@ export default async function NotePage({ params }: NotePageProps) {
               </span>
               <div className="h-1 w-1 rounded-full bg-border" />
               <span className="flex items-center gap-2">
-                 <svg
+                <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="14"
                   height="14"
@@ -130,18 +110,18 @@ export default async function NotePage({ params }: NotePageProps) {
           </div>
 
           <div className="mt-32 border-t border-border/40 pt-20">
-            <div className="flex flex-col sm:flex-row items-center justify-between gap-10 rounded-[3rem] bg-accent/10 p-12 lg:p-16">
+            <div className="flex flex-col sm:flex-row items-center justify-between gap-10 rounded-3xl bg-accent/10 p-12 lg:p-16">
               <div>
                 <h3 className="text-3xl font-black tracking-tight text-foreground">Retaining knowledge?</h3>
                 <p className="mt-4 text-lg font-medium text-foreground/40">Share this guide with your cohort to reinforce learning.</p>
               </div>
               <div className="flex gap-4">
-                <button className="rounded-2xl border border-border bg-background px-8 py-4 text-sm font-black uppercase tracking-widest transition-all hover:bg-primary hover:text-white hover:border-primary active:scale-95">
+                <button className="rounded-2xl border border-border bg-background px-8 py-4 text-sm font-black uppercase tracking-widest transition-all hover:bg-primary hover:text-white hover:border-primary active:scale-95 focus-ring">
                   Copy Protocol
                 </button>
                 <Link
                   href={`/notes/${level}`}
-                  className="rounded-2xl bg-primary px-8 py-4 text-sm font-black uppercase tracking-widest text-white shadow-xl shadow-primary/20 transition-all hover:scale-105 active:scale-95"
+                  className="rounded-2xl bg-primary px-8 py-4 text-sm font-black uppercase tracking-widest text-white shadow-xl shadow-primary/20 transition-all hover:scale-105 active:scale-95 focus-ring"
                 >
                   Explore More
                 </Link>
@@ -153,8 +133,8 @@ export default async function NotePage({ params }: NotePageProps) {
         <aside className="hidden lg:block w-80 shrink-0">
           <div className="sticky top-32 space-y-12">
             <TableOfContents headings={headings} />
-            
-            <div className="rounded-[2.5rem] bg-primary p-10 text-primary-foreground shadow-2xl shadow-primary/20 relative overflow-hidden group">
+
+            <div className="rounded-3xl bg-primary p-10 text-primary-foreground shadow-2xl shadow-primary/20 relative overflow-hidden group">
               <div className="absolute top-[-20%] right-[-20%] h-32 w-32 rounded-full bg-white/10 blur-2xl group-hover:bg-white/20 transition-colors" />
               <div className="relative z-10">
                 <div className="mb-6 inline-block rounded-xl bg-white/20 px-3 py-1 text-[10px] font-black uppercase tracking-widest">Active Study</div>
@@ -162,7 +142,7 @@ export default async function NotePage({ params }: NotePageProps) {
                 <p className="mt-4 text-sm font-medium opacity-80 leading-relaxed">
                   Now that you&apos;ve read the theory, solve some past papers for this topic.
                 </p>
-                <Link href={`/level/${level}`} className="mt-10 flex items-center gap-2 font-black text-xs uppercase tracking-[0.2em] group-hover:gap-4 transition-all">
+                <Link href={`/level/${level}`} className="mt-10 flex items-center gap-2 font-black text-xs uppercase tracking-[0.2em] group-hover:gap-4 transition-all focus-ring">
                   Solve Papers <span>→</span>
                 </Link>
               </div>

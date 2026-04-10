@@ -1,0 +1,485 @@
+--- PAGE 1 ---
+Cambridge (CIE) IGCSE
+Chemistry
+Organic Families
+Contents
+Fossil Fuels
+Alkanes
+Alkenes
+Addition Reactions
+Alcohols
+Carboxylic Acids
+Ethanoic Acid & Esterification ReactionsYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 1
+--- PAGE 2 ---
+Fossil Fuels
+Common fossil fuels
+A fuel is a substance which when burned, releases heat energy
+This heat can be transferred into electricity, which we use in our daily lives
+Most common fossil fuels include coal, natural gas and petroleum
+Methane, CH, is the main constituent of natural gas and is a hydrocarbon 
+Hydrocarbons are made from hydrogen and carbon atoms only
+Petroleum & fractional distillation
+Petroleum
+Petroleum is also called crude oil and is a mixture of hydrocarbons which also contains
+natural gas
+It is a thick, sticky, black liquid that is found under porous rock (under the ground and
+under the sea) 
+The location of crude oil 4Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 2
+--- PAGE 3 ---
+Crude oil is located under the sea
+Petroleum itself as a mixture isn't very useful but each component part of the mixture,
+called a fraction, is useful and each fraction has different applications
+Fractional distillation
+Each fraction consists of groups of hydrocarbons of similar chain lengths
+The fractions in petroleum are separated from each other in a process called fractional
+distillation
+The molecules in each fraction have similar properties and boiling points, which depend
+on the number of carbon atoms in the chain
+The size of each molecule is directly related to how many carbon and hydrogen atoms
+the molecule contains
+Most fractions contain mainly alkanes, which are compounds of carbon and hydrogen
+with only single bonds between them
+Diagram to show fractional distillation
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 3
+--- PAGE 4 ---
+The process separates the fractions according to their boiling point
+Fractional distillation is carried out in a fractionating column which has a temperature
+gradient 
+It is very hot at the bottom of the column and cooler at the top
+During the process of fractional distillation:
+The crude oil is heated and vapourises
+The vapours of hydrocarbons enter the column which has a temperature gradient
+The vapours of hydrocarbons with high boiling points condense at the bottom of
+the column
+The vapours of hydrocarbons with lower boiling points rise up the column and
+condense at the top 
+Properties of fractions
+Viscosity
+This refers to the ease of flow of a liquid.
+High viscosity liquids are thick and flow less easily.
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 4
+--- PAGE 5 ---
+As the number of carbon atoms increases, the attraction between the hydrocarbon
+molecules also increases which results in the liquid becoming more viscous with the
+increasing length of the hydrocarbon chain.
+Going down the column, the viscosity of the fractions increases
+Melting point/boiling point
+As the molecules get larger, the intermolecular attraction becomes greater.
+More heat is needed to separate the molecules.
+Going down the column, the boiling points of the fractions increases
+Volatility
+Volatility refers to the tendency of a substance to vaporise.
+As the size of the hydrocarbon increases, the attraction between the molecules
+increases 
+Going down the column, the volatility of the fractions therefore decreases 
+Uses of Fractions
+Refinery gas: heating and cooking
+Gasoline: fuel for cars (petrol)
+Naphtha: raw product for producing chemicals
+Kerosene: for making jet fuel (paraffin)
+Diesel: fuel for diesel engines (gas oil)
+Fuel oil: fuel for ships and for home heating
+Lubricating oil: for lubricants, polishes, waxes
+Bitumen: for surfacing roads
+Table to show the trends in properties
+Fraction Number of
+carbon
+atomsBoiling
+point range
+/ CViscosity  Volatility 
+Refinery gas 1−4 Below 25 Viscosity increases
+going down the
+fractionsVolatility decreases
+going down the
+fractionsGasoline /
+petrol4−12 40−100
+Naptha 7−14 90−150
+Kerosene /
+paraffin12−16 150−240oYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 5
+--- PAGE 6 ---
+Diesel / gas
+oil 14−18 220−300
+Fuel oil 19−25 250−320
+Lubricating
+oil 20−40 300−350
+Bitumen More than 70  More than
+350 
+Examiner Tips and Tricks
+You must be able to recall a use for each fraction as well describe the trends in
+properties. Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 6
+--- PAGE 7 ---
+Alkanes
+Alkanes: properties & bonding
+What is an alkane?
+Alkanes are a group of saturated hydrocarbons
+The term saturated means that they only have single carbon-carbon bonds, there are no
+double bonds
+Alkanes have covalent bonds as they consist of non-metal atoms 
+The general formula of the alkanes is CH
+Table of alkanes
+Displayed formula Name Molecular
+formula
+methane CH
+ethane CH
+propane CH
+butane CHn2n+2
+4
+2 6
+3 8
+4 10Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 7
+--- PAGE 8 ---
+pentane CH
+The first five members of the alkane homologous series
+Alkanes are colourless compounds which have a gradual change in their physical
+properties as the number of carbon atoms in the chain increases
+They are generally unreactive compounds but they:
+Undergo combustion
+Can be cracked into smaller molecules
+React with halogens in the presence of light in substitution reactions
+Combustion of alkanes
+Alkanes undergo complete combustion to form carbon dioxide and water:
+Alkane + oxygen →  carbon dioxide + water
+Combustion of methane:
+CH (g) + 2O (g) →  CO (g) + 2HO (l)
+Combustion of ethane:
+CH (g) + 3½O (g) →  2CO (g) + 3HO (l)
+Combustion of propane:
+CH (g) + 5O (g) →  3CO (g) + 4HO (l)
+Combustion of butane:
+CH  (g) + 6½O (g) →  4CO (g) + 5HO (l)
+Substitution reaction of alkanes with
+halogens
+Extended tier only
+5 12
+Examiner Tips and Tricks
+Co-ordinated students only need to be able to name and draw the displayed formula
+for methane and ethane but extended students should know the whole table. 
+4 2  2 2
+2 6 2  2 2
+3 8 2  2 2
+4 10 2  2 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 8
+--- PAGE 9 ---
+In a substitution reaction, one atom (or group of atoms) is swapped with another atom
+(or group of atoms)
+Alkanes undergo a substitution reaction with halogens in the presence of ultraviolet
+radiation (sunlight is a source of UV radiation)
+This is called a photochemical reaction
+The UV light provides the activation energy, E, for the reaction 
+A hydrogen atom is replaced with the halogen atom
+More than one hydrogen atom can be substituted depending on the amount of
+ultraviolet radiation there is
+In the presence of ultraviolet (UV) radiation, methane reacts with chlorine to form
+chloromethane and hydrogen chloridea
+Examiner Tips and Tricks
+You need to be able to draw the displayed and structural formulae of the products
+formed when chlorine replaces one hydrogen atom (also known as
+monosubstitution) Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 9
+--- PAGE 10 ---
+Alkenes
+Catalytic cracking
+Alkenes are unsaturated hydrocarbons
+This means that they contain at least one carbon-carbon double bond (C=C)
+They have covalent bonds
+Their general formula is CH
+The presence of the double bond, C=C, means they can make more bonds with other
+atoms by opening up the C=C bond and allowing incoming atoms to form another single
+bond with each carbon atom of the functional group
+Each of these carbon atoms now forms 4 single bonds instead of 1 double and 2 single
+bonds
+This makes them much more reactive than alkanes
+Table of alkenes
+Displayed formula Name Molecular
+formula
+ethene CH
+propene CH
+but-1−
+eneCHn2n
+2 4
+3 6
+4 8Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 10
+--- PAGE 11 ---
+pent-1−
+eneCH
+The first four members of the alkene homologous series
+Manufacture of alkenes
+Although there is use for each fraction obtained from the fractional distillation of crude
+oil, the amount of longer chain hydrocarbons produced is far greater than needed
+These long chain hydrocarbon molecules are further processed to produce other
+products
+A process called catalytic cracking is used to convert longer-chain molecules into
+short-chain and more useful hydrocarbons
+Shorter chain alkanes, alkenes and hydrogen are produced from the cracking of longer
+chain alkanes
+Alkenes can be used to make polymers and the hydrogen used to make ammonia
+Kerosene and diesel oil are often cracked to produce petrol, other alkenes and
+hydrogen
+Cracking involves heating the hydrocarbon molecules to around 600 – 700°C
+to vaporise them
+The vapours then pass over a hot powdered catalyst of alumina or silica
+This process breaks covalent bonds in the molecules as they come into contact with the
+surface of the catalyst, causing thermal decomposition reactions
+The molecules are broken up in a random way which produces a mixture of smaller
+alkanes and alkenes
+Hydrogen and a higher proportion of alkenes are formed at higher temperatures and
+higher pressure
+The cracking of decane 
+5 10
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 11
+--- PAGE 12 ---
+Decane is catalytically cracked to produce octane for petrol and ethene for ethanol
+Distinguishing from alkanes
+The presence of the C=C double bond in an alkene but not an alkane allows us to
+distinguish between them
+To do this, bromine water is used
+Bromine water is an orange coloured solution
+When bromine water is shaken with an alkane the solution remains orange
+When bromine water is shaken with an alkene, the solution will go colourless, as the
+bromine can add across the double bond meaning it is no longer in solution
+How to distinguish between alkanes and alkenes 
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 12
+--- PAGE 13 ---
+Alkenes will decolourise bromine water
+Examiner Tips and Tricks
+When describing what happens to bromine water in an alkene ensure you say
+colourless, and not clear. Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 13
+--- PAGE 14 ---
+Addition Reactions
+Addition reactions
+Extended tier only
+Alkenes undergo addition reactions, where atoms from a small molecule add across the
+C=C double bond
+In an addition reaction:
+The C=C bond breaks
+New single bonds form
+Only one product is formed
+Alkenes and bromine
+The reaction between an alkene and bromine is an addition reaction.
+Bromine atoms add across the C=C double bond
+A saturated compound is formed
+Aqueous bromine is orange and is used as a test for alkenes.
+When bromine water is added to an alkene, it is decolourised (orange →  colourless)
+This happens because bromine reacts with the C=C bond and is no longer in solution
+Example:
+Alkenes and hydrogen
+When alkenes react with hydrogen, an alkane is formed
+This is an addition reaction
+Bromine atoms add across the C=C in the addition reaction of ethene and bromineYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 14
+--- PAGE 15 ---
+A nickel catalyst is required
+Examples:
+Ethene + hydrogen →  ethane
+Propene + hydrogen →  propane
+ Alkenes and steam
+When alkenes react with steam, an alcohol is formed
+This is an addition reaction
+It is also called a hydration reaction
+An acid catalyst is required
+Examples:
+Ethene + steam →  ethanol
+Propene + steam →  propanol
+Hydrogen atoms add across the C=C in the addition reaction of ethene and hydrogen
+A water molecule adds across the C=C in the addition reaction (hydration) of ethene with
+water to produce ethanolYour notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 15
+--- PAGE 16 ---
+Examiner Tips and Tricks
+You need to be able to draw the structural and displayed formulae of the products of
+alkenes with steam, hydrogen and bromine.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 16
+--- PAGE 17 ---
+Alcohols
+Alcohols
+All alcohols contain the hydroxyl (-OH) functional group which is the part of alcohol
+molecules that is responsible for their characteristic reactions
+Alcohols are a homologous series of compounds that have the general formula
+CH OH
+They differ by one -CH in the molecular formulae from one member to the next
+Table showing the first three alcohols
+Name Formula Displayed formula
+Methanol CHOH
+Ethanol CHOH
+Propanol CHOH
+Ethanol (CHOH) is one of the most important alcohols
+Ethanol can also be represented by its structural formula CHCHOH
+It is the type of alcohol found in alcoholic drinks such as wine and beern2n+1
+2
+3
+2 5
+3 7
+2 5
+3 2Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 17
+--- PAGE 18 ---
+It is also used as fuel for cars and as a solvent
+Ethanol will undergo complete combustion and burn in excess oxygen to produce
+carbon dioxide and water 
+CHOH (l) + 3O (g) →  2CO  (g) + 3HO (l)
+The manufacture of ethanol
+There are two methods used to manufacture ethanol:
+The hydration of ethene with steam
+The fermentation of glucose
+Both methods have advantages and disadvantages which are considered
+Hydration of ethene
+A mixture of ethene and steam is passed over a hot catalyst of phosphoric acid at a
+temperature of approximately 300 °C
+The pressure used is 60 atmospheres (6000kPa)
+The gaseous ethanol is then condensed into a liquid for use
+A water molecule adds across the C=C in the hydration of ethene to produce ethanol
+Fermentation of glucose
+Sugar or starch is dissolved in water and yeast is added
+The mixture is then fermented between 25 and 35 °C with the absenceof oxygen for a
+few days
+Yeast contains enzymes that catalyse the break down of starch or sugar to glucose
+If the temperature is too low the reaction rate will be too slow and if it is too high the
+enzymes will become denatured
+The yeast respire anaerobically using the glucose to form ethanol and carbon dioxide:2 5 2  2 2
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 18
+--- PAGE 19 ---
+CH O  → 2CO  + 2CHOH
+The yeast are killed off once the concentration of alcohol reaches around 15%, so the
+reaction vessel is emptied and the process is started again
+Ethanol production by fermentation is therefore a batch process
+Comparing methods of ethanol
+production
+Extended tier only
+Hydration of ethene Fermentation
+Equipment complex set up required simple equipment needed
+Raw materials uses non- renewable resources
+(crude oil) uses renewable resources (sugar
+cane)
+Type of
+processcontinuous process- a steam of
+reactants is constantly passed
+over a catalystbatch process- everything is mixed
+together in a reaction vessel and
+left for several days and the
+process repeated again
+Rate of
+reactionfast very slow (several days)
+Quality of
+productproduces pure ethanol produces a dilute solution
+requiring further processing
+Atmospheric
+effectsno greenhouse gases produced
+but pollutants are formed from the
+burning of fossil fuels to maintain
+high temperaturescarbon dioxide produced which is
+a greenhouse gas
+Reaction
+conditionshigh temperatures and pressures
+required increasing the energy
+input and costlow temperatures required 6 12 6 2 2 5
+Examiner Tips and Tricks
+Make sure you learn the conditions for both hydration and fermentation.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 19
+--- PAGE 20 ---
+Carboxylic Acids
+Carboxylic acids
+The carboxylic acids behave like other acids
+They react with:
+metals to form a salt and hydrogen
+carbonates to form a salt, water and carbon dioxide gas
+bases to form a salt and water
+The salts formed by the reaction of carboxylic acids all end –anoate
+So methanoic acid forms a salt called methanoate, ethanoic a salt called ethanoate etc.
+In the reaction with metals, a metal salt and hydrogen gas are produced
+Example reactions of carboxylic acids 
+The reaction of ethanoic acid with metals such asmagnesium forms the salt magnesium
+ethanoate and hydrogen gas: 
+2CHCOOH + Mg →  (CHCOO)Mg + H
+The neutralisation reaction of a carboxylic acid with a hydroxide produces salt and
+water
+For example, the reaction between potassium hydroxide and ethanoic acid forms the
+salt potassium ethanoate and water: 
+CHCOOH + KOH →  CHCOOK + HO
+The reaction of a carboxylic acid with a carbonate produces a metal salt, water and
+carbon dioxide
+For example, in the reaction between potassium carbonate and ethanoic acid, the salt
+potassium ethanoate is formed with water and carbon dioxide
+2CHCOOH + KCO  → 2CHCOOK + HO + CO3 3 2 2
+3 3 2
+3 2 3 3 2 2
+Examiner Tips and Tricks
+You need to be able to name and give the formulae of the salts produced in these
+reactions.Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 20
+--- PAGE 21 ---
+Ethanoic Acid & Esterification Reactions
+Formation of ethanoic acid
+Extended tier only
+Two methods used to make carboxylic acids are:
+Oxidation by fermentation
+Using oxidising agents 
+The microbial oxidation (fermentation) of ethanol will produce a weak solution of
+vinegar (ethanoic acid)
+This occurs when a bottle of wine is opened as bacteria in the air (acetobacter) will use
+atmospheric oxygen from air to oxidise the ethanol in the wine
+CHOH (aq) + O  (g) →  CHCOOH (aq)+ HO (l)
+The acidic, vinegary taste of wine which has been left open for several days is due to the
+presence of ethanoic acid
+Alternatively, oxidising agent potassium manganate(VII) can be used 
+This involves heating ethanol with acidified potassium manganate(VII) in the presence
+of an acid 
+The heating is performed under reflux which involves heating the reaction mixture in a
+vessel with a condenser attached to the top
+The condenser prevents the volatile alcohol from escaping the reaction vessel as
+alcohols have low boiling points
+The equation for the reaction is:
+CHCHOH (aq) + 2[O]  →   CHCOOH (aq) + HO (l)
+The solution will change from purple to colourless
+The oxidising agent is represented by the symbol for oxygen in square brackets
+Diagram showing the experimental setup for the oxidation
+with KMnOusing reflux apparatus2 5 2 3 2
+3 2 3 2
+4 Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 21
+--- PAGE 22 ---
+Ethanol is heated with acidified potassium manganate(VII)in the presence of an acid 
+Esterification
+Extended tier only
+Alcohols and carboxylic acids react to make esters in esterification reactions
+Esters are compounds with the functional group R-COO-R
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 22
+--- PAGE 23 ---
+Esters are sweet-smelling oily liquids used in food flavourings and perfumes
+An acid catalyst is required for an esterification reaction
+Ethanoic acid will react with ethanol in the presence of concentrated sulfuric acid
+(catalyst) to form ethyl ethanoate:
+CHCOOH (aq) + CHOH (aq)  ⇌   CHCOOCH (aq) + HO (l)
+Diagram showing the formation of ethyl ethanoate
+3 2 5 3 2 5  2
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 23
+--- PAGE 24 ---
+During this esterification reaction, a molecule of water is also produced
+Naming Esters
+An ester is made from an alcohol and carboxylic acid
+The first part of the name indicates the length of the carbon chain in the alcohol, and it
+ends with the letters ‘- yl’
+The second part of the name indicates the length of the carbon chain in the carboxylic
+acid, and it ends with the letters ‘- oate’
+E.g. the ester formed from pentanol and butanoic acid is called pentyl butanoate
+Diagram showing the origin of each carbon chain in ester; this ester is ethyl butanoate
+Summary table of some esters and the compounds they are formed from
+Name of ester  Alcohol and carboxylic acid it is formed from
+propyl methanoate  propanol and methanoic acid
+methyl butanoate  methanol and butanoic acid
+ethyl propanoate  ethanol and propanoic acid
+Your notes
+© 2026 Save My Exams, Ltd. Get more and ace your exams at savemyexams.com 24

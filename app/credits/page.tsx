@@ -1,12 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import AppHeader from "@/components/ui/AppHeader";
+import ScrollReveal from "@/components/ui/ScrollReveal";
+import { StarrySky } from "@/components/StarrySky";
 
 const DiscordIcon = () => (
-  <svg 
-    viewBox="0 0 24 24" 
-    width="18" 
-    height="18" 
+  <svg
+    viewBox="0 0 24 24"
+    width="18"
+    height="18"
     fill="currentColor"
     className="opacity-80"
   >
@@ -21,28 +24,23 @@ const InstagramIcon = () => (
 export default function CreditsPage() {
   return (
     <div className="min-h-screen bg-background text-foreground selection:bg-primary/20">
-      {/* Navigation */}
-      <nav className="fixed top-0 z-50 w-full border-b border-border/40 bg-background/60 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <Link href="/" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-lg shadow-primary/20">
-              <span className="text-xl font-bold italic">B</span>
-            </div>
-            <span className="text-xl font-black tracking-tighter">Bulk<span className="text-primary">Papers</span></span>
-          </Link>
-          <Link href="/" className="text-sm font-bold text-foreground/60 transition-colors hover:text-primary">
+      <StarrySky interactive={false} speedMultiplier={0.5} />
+      <AppHeader
+        breadcrumbs={[{ label: "Credits" }]}
+        rightContent={
+          <Link href="/" className="text-sm font-bold text-foreground/60 transition-colors hover:text-primary focus-ring">
             Back Home
           </Link>
-        </div>
-      </nav>
+        }
+      />
 
-      <main className="mx-auto max-w-4xl px-6 pt-32 pb-24">
-        <div className="mb-16 text-center">
+      <main className="mx-auto max-w-4xl px-6 pt-24 pb-24 page-enter">
+        <div className="mb-16 text-center animate-slide-up">
           <h1 className="text-5xl font-black tracking-tight sm:text-7xl mb-6">
-            The <span className="text-primary italic">Squad.</span>
+            The <span className="gradient-text italic">Squad.</span>
           </h1>
           <p className="text-xl text-foreground/60 font-medium max-w-2xl mx-auto">
-            The people who spent way too much time making sure you don't have to.
+            The people who spent way too much time making sure you don&apos;t have to.
           </p>
         </div>
 
@@ -60,7 +58,7 @@ export default function CreditsPage() {
               }
             },
             {
-              name: "Mohasan Mohammed Siam",
+              name: "Mohammed Siam",
               grade: "9G",
               role: "Head of Curation",
               desc: "Hunting down every single past paper and note known to man.",
@@ -80,59 +78,78 @@ export default function CreditsPage() {
                 discord: "wackprod.",
                 instagram: "k_sadad0"
               }
+            },
+            {
+              name: "Zara Izzah Hossain",
+              grade: "9G",
+              role: "Resource Specialist",
+              desc: "Compiling school worksheets, resources and making predicted papers.",
+              emoji: "📝",
+              socials: {
+                discord: "qsos",
+                instagram: "zaraizzahh"
+              }
             }
           ].map((member, idx) => (
-            <div key={idx} className="group relative rounded-[2.5rem] border border-border bg-accent/5 p-10 transition-all hover:bg-background hover:shadow-2xl hover:shadow-primary/5">
-              <div className="flex flex-col md:flex-row items-start md:items-center gap-8">
-                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-3xl bg-background text-4xl shadow-sm transition-transform group-hover:scale-110 group-hover:rotate-6">
-                  {member.emoji}
-                </div>
-                <div className="flex-1">
-                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
-                    <div>
-                      <h3 className="text-3xl font-black text-foreground">{member.name}</h3>
-                      <p className="text-sm font-black uppercase tracking-widest text-primary mt-1">
-                        {member.role} — {member.grade}
-                      </p>
-                    </div>
-                    <div className="flex gap-3">
-                      <div className="flex items-center gap-2 rounded-xl bg-accent/50 px-3 py-1.5 text-xs font-bold text-foreground/60">
-                        <DiscordIcon />
-                        {member.socials.discord}
-                      </div>
-                      <a 
-                        href={`https://instagram.com/${member.socials.instagram}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center gap-2 rounded-xl bg-accent/50 px-3 py-1.5 text-xs font-bold text-foreground/60 hover:bg-primary/10 hover:text-primary transition-all"
-                      >
-                        <InstagramIcon />
-                        {member.socials.instagram}
-                      </a>
-                    </div>
+            <ScrollReveal key={idx} animation="slide-up" delay={idx * 100}>
+              <div className="group relative rounded-3xl border border-border bg-accent/5 p-10 transition-all hover:bg-background hover:shadow-2xl hover:shadow-primary/5">
+                <div className="flex flex-col md:flex-row items-start md:items-center gap-8">
+                  <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-3xl bg-background text-4xl shadow-sm transition-transform group-hover:scale-110 group-hover:rotate-6">
+                    {member.emoji}
                   </div>
-                  <p className="text-lg text-foreground/60 leading-relaxed font-medium">
-                    {member.desc}
-                  </p>
+                  <div className="flex-1">
+                    <div className="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-4">
+                      <div>
+                        <h3 className="text-3xl font-black text-foreground">{member.name}</h3>
+                        <p className="text-sm font-black uppercase tracking-widest text-primary mt-1">
+                          {member.role} — {member.grade}
+                        </p>
+                      </div>
+                      {member.socials && (
+                        <div className="flex gap-3">
+                          <div className="flex items-center gap-2 rounded-xl bg-accent/50 px-3 py-1.5 text-xs font-bold text-foreground/60 transition-all hover:bg-primary/10 hover:text-primary">
+                            <DiscordIcon />
+                            {member.socials.discord}
+                          </div>
+                          <a
+                            href={`https://instagram.com/${member.socials.instagram}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-2 rounded-xl bg-accent/50 px-3 py-1.5 text-xs font-bold text-foreground/60 hover:bg-primary/10 hover:text-primary transition-all focus-ring"
+                          >
+                            <InstagramIcon />
+                            {member.socials.instagram}
+                          </a>
+                        </div>
+                      )}
+                    </div>
+                    <p className="text-lg text-foreground/60 leading-relaxed font-medium">
+                      {member.desc}
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
+            </ScrollReveal>
           ))}
         </div>
 
-        <div className="mt-20 rounded-[2rem] border-2 border-dashed border-border p-12 text-center bg-accent/5">
-          <h4 className="text-xl font-black mb-4 uppercase tracking-widest text-foreground/40">Want to help?</h4>
-          <p className="text-lg text-foreground/50 leading-relaxed font-medium max-w-xl mx-auto">
-            If you have notes or resources that should be on here, catch one of us at school. We're always looking to expand the library.
-          </p>
-        </div>
+        <ScrollReveal animation="scale-in" className="mt-20">
+          <div className="rounded-3xl border-2 border-dashed border-border p-12 text-center bg-accent/5">
+            <h4 className="text-xl font-black mb-4 uppercase tracking-widest text-foreground/40">Want to help?</h4>
+            <p className="text-lg text-foreground/50 leading-relaxed font-medium max-w-xl mx-auto">
+              If you have notes or resources that should be on here, catch Easir, Siam, Sadad, or Zara at school. We&apos;re always looking to expand the library.
+            </p>
+          </div>
+        </ScrollReveal>
       </main>
 
       <footer className="border-t border-border/40 bg-accent/5 py-12">
         <div className="mx-auto max-w-7xl px-6 text-center">
-          <p className="text-sm font-bold text-foreground/40">&copy; {new Date().getFullYear()} BulkPapers. For GIS students.</p>
+          <p className="text-sm font-bold text-foreground/40">&copy; {new Date().getFullYear()} GlenVault. For GIS students.</p>
         </div>
       </footer>
     </div>
   );
 }
+
+

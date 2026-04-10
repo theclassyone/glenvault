@@ -1,0 +1,64 @@
+PHYSICS PDF TABLE OF CONTENTS EXTRACTION
+==========================================
+
+The extraction script is ready to run. To execute it, follow these steps:
+
+OPTION 1: Use Command Line
+---------------------------
+1. Open Command Prompt (cmd.exe) or PowerShell
+2. Navigate to: D:\Projects\GlenVault
+3. Run the command:
+   python extract_physics_toc_final.py
+
+OPTION 2: Use Batch File
+--------------------------
+1. Navigate to: D:\Projects\GlenVault
+2. Double-click on: run_extraction.bat
+
+OPTION 3: Direct Python Execution
+-----------------------------------
+From the file explorer:
+1. Right-click on extract_physics_toc_final.py
+2. Select "Open with" → Python
+
+SCRIPT DETAILS
+==============
+- Script location: D:\Projects\GlenVault\extract_physics_toc_final.py
+- PDF directory: D:\Projects\GlenVault\pdfstoconvertintonotes\PHYSICS
+- Output file: D:\Projects\GlenVault\PHYSICS_TOC_EXTRACTION.txt
+
+The script will:
+1. Process all 18 Physics PDF files
+2. Extract text from the first 10 pages of each PDF
+3. Locate the "Contents" or "Table of Contents" section
+4. Extract all subtopic titles (removing page numbers)
+5. Save formatted results to PHYSICS_TOC_EXTRACTION.txt
+
+EXPECTED OUTPUT
+===============
+The results file will contain entries like:
+
+PDF: Energy Sources.pdf
+Subtopics:
+- Renewable and Non-renewable Sources
+- Solar Energy
+- Wind Energy
+- Wave Energy
+- Tidal Energy
+- Geothermal Energy
+- Biomass
+
+(etc. for all 18 PDFs)
+
+REQUIREMENTS
+============
+- Python 3.x
+- pdfplumber (will be auto-installed if missing)
+
+AFTER EXECUTION
+================
+1. Check if D:\Projects\GlenVault\PHYSICS_TOC_EXTRACTION.txt was created
+2. The file should contain table of contents for all 18 PDFs
+3. You can open it with any text editor to view the results
+
+Questions or issues? The script provides detailed progress output while running.

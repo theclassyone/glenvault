@@ -25,12 +25,12 @@ export default function NotesRenderer({ content, imageBasePath = "/notes-images"
         if (part.type === "markdown") {
           return (
             <div
-                key={index}
-                className="prose prose-slate dark:prose-invert max-w-none"
-                dangerouslySetInnerHTML={{ __html: parseMarkdown(part.content, seenHeadingIds) }}
-              />
-            );
-          }
+              key={index}
+              className="prose prose-slate dark:prose-invert max-w-none"
+              dangerouslySetInnerHTML={{ __html: parseMarkdown(part.content, seenHeadingIds) }}
+            />
+          );
+        }
 
         if (part.type === "image") {
           const fallbackSources = [normalizePath(imageBasePath, part.content)];
@@ -38,10 +38,16 @@ export default function NotesRenderer({ content, imageBasePath = "/notes-images"
           return (
             <figure key={index} className="group relative my-8 overflow-hidden rounded-2xl border border-border">
               <div className="relative aspect-video bg-accent">
+                {/* Shimmer loading placeholder */}
+                <div className="absolute inset-0 shimmer-loading" />
                 <img
                   src={fallbackSources[0]}
                   alt={part.content}
                   className="absolute inset-0 h-full w-full object-contain"
+                  onLoad={(e) => {
+                    const prev = e.currentTarget.previousElementSibling as HTMLElement | null;
+                    if (prev) prev.style.display = "none";
+                  }}
                   onError={(e) => {
                     const target = e.currentTarget as HTMLImageElement & {
                       __fallbackIndex?: number;
